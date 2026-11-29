@@ -27,23 +27,1981 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <style>
-        /* SIFEA signature cursor — polished silver shears with subtle feather wings */
+        /* Small silver winged-scissors cursor */
         :root {
-            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.42%22%20stop-color%3D%22%23c5ccd1%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2365717a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7fafc%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22sh%22%20x%3D%22-40%25%22%20y%3D%22-40%25%22%20width%3D%22180%25%22%20height%3D%22180%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221.1%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2317212a%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M17%2020%207%207M17%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%20opacity%3D%22.3%22%20filter%3D%22url(%23sh)%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%2020%207%207M18%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%227%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2233%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23dce2e6%22%20stroke%3D%22%2353616a%22%2F%3E%3Cpath%20d%3D%22M19%2017%20C15%2010%209%208%203%2010%20C7%2014%2012%2017%2018%2019%20M20%2017%20C24%2010%2030%208%2037%2010%20C33%2014%2027%2017%2021%2019%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M4%2010%209%2012%207%208M36%2010%2031%2012%2033%208%22%20stroke-width%3D%221.1%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%221%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E") 18 20, auto;
-            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.42%22%20stop-color%3D%22%23c5ccd1%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2365717a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7fafc%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22sh%22%20x%3D%22-40%25%22%20y%3D%22-40%25%22%20width%3D%22180%25%22%20height%3D%22180%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221.1%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2317212a%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M17%2020%207%207M17%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%20opacity%3D%22.3%22%20filter%3D%22url(%23sh)%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%2020%207%207M18%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%227%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2233%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23dce2e6%22%20stroke%3D%22%2353616a%22%2F%3E%3Cpath%20d%3D%22M19%2017%20C15%2010%209%208%203%2010%20C7%2014%2012%2017%2018%2019%20M20%2017%20C24%2010%2030%208%2037%2010%20C33%2014%2027%2017%2021%2019%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M4%2010%209%2012%207%208M36%2010%2031%2012%2033%208%22%20stroke-width%3D%221.1%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%221%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E") 18 20, pointer;
+            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22m%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5f7f8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23m)%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3C!--%20compact%2C%20recognizable%20crossed%20scissor%20blades%20--%3E%0A%3Cpath%20d%3D%22M8%207%20L15.5%2016%20L26%205%20M8%2025%20L15.5%2016%20L26%2027%22%2F%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%226%22%20r%3D%223.1%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2226%22%20r%3D%223.1%22%2F%3E%0A%3Ccircle%20cx%3D%2215.5%22%20cy%3D%2216%22%20r%3D%221.6%22%20fill%3D%22%23dfe4e7%22%2F%3E%0A%3C!--%20small%20feathered%20wings%20extending%20from%20the%20pivot%20--%3E%0A%3Cpath%20d%3D%22M15%2014%20C12%2010%208%209%203%2010%20C6%2013%2010%2015%2015%2016%20M15%2013%20C11%207%208%205%205%205%20C7%209%2010%2012%2015%2015%22%2F%3E%0A%3Cpath%20d%3D%22M16%2014%20C19%2010%2023%209%2029%2010%20C26%2013%2021%2015%2016%2016%20M16%2013%20C20%207%2024%205%2027%205%20C25%209%2021%2012%2016%2015%22%2F%3E%0A%3Cpath%20d%3D%22M5%2010l4%202m-2-6%204%204m16%200-4%202m2-6-4%204%22%20stroke%3D%22%2369737a%22%20stroke-width%3D%22.55%22%2F%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E") 7 6, auto;
+            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22m%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5f7f8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23m)%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3C!--%20compact%2C%20recognizable%20crossed%20scissor%20blades%20--%3E%0A%3Cpath%20d%3D%22M8%207%20L15.5%2016%20L26%205%20M8%2025%20L15.5%2016%20L26%2027%22%2F%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%226%22%20r%3D%223.1%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2226%22%20r%3D%223.1%22%2F%3E%0A%3Ccircle%20cx%3D%2215.5%22%20cy%3D%2216%22%20r%3D%221.6%22%20fill%3D%22%23dfe4e7%22%2F%3E%0A%3C!--%20small%20feathered%20wings%20extending%20from%20the%20pivot%20--%3E%0A%3Cpath%20d%3D%22M15%2014%20C12%2010%208%209%203%2010%20C6%2013%2010%2015%2015%2016%20M15%2013%20C11%207%208%205%205%205%20C7%209%2010%2012%2015%2015%22%2F%3E%0A%3Cpath%20d%3D%22M16%2014%20C19%2010%2023%209%2029%2010%20C26%2013%2021%2015%2016%2016%20M16%2013%20C20%207%2024%205%2027%205%20C25%209%2021%2012%2016%2015%22%2F%3E%0A%3Cpath%20d%3D%22M5%2010l4%202m-2-6%204%204m16%200-4%202m2-6-4%204%22%20stroke%3D%22%2369737a%22%20stroke-width%3D%22.55%22%2F%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E") 7 6, pointer;
         }
-        html, body, body * { cursor: var(--sifea-scissors-cursor); }
-        a, button, [role="button"], input[type="button"], input[type="submit"],
-        input[type="reset"], .btn, summary, label[for], [onclick] {
+        html, body { cursor: var(--sifea-scissors-cursor); }
+        a, button, [role="button"], input[type="button"], input[type="submit"], .btn, summary, label[for] {
             cursor: var(--sifea-scissors-pointer) !important;
         }
-        input:not([type="button"]):not([type="submit"]):not([type="reset"]),
-        textarea, select, [contenteditable="true"] { cursor: text !important; }
+        input, textarea, select, [contenteditable="true"] { cursor: text !important; }
         @media (hover: none), (pointer: coarse) {
-            html, body, body *, a, button, [role="button"], .btn, [onclick] { cursor: auto !important; }
+            html, body, a, button, [role="button"], .btn { cursor: auto !important; }
         }
 
-        
+        :root {
+            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2296%22%20viewBox%3D%220%200%2096%2096%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22steel%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.22%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23f8fafb%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2369737b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e7ecef%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22dark%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23171c20%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23929ba1%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3Cg%20stroke%3D%22%2315191c%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%3E%0A%20%3C!--%20upright%20scissor%20blades%20--%3E%0A%20%3Cpath%20d%3D%22M45%2048%20L40%207%20Q39%203%2042%203%20Q45%203%2046%207%20L51%2048Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M51%2048%20L55%207%20Q56%203%2059%204%20Q62%205%2060%209%20L55%2050Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20left%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M45%2039%20C34%2036%2019%2025%2010%2018%20C6%2015%203%2017%205%2021%20C13%2034%2027%2043%2043%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M44%2046%20C31%2043%2019%2037%2010%2032%20C6%2030%204%2033%207%2037%20C16%2047%2029%2052%2043%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M43%2053%20C31%2051%2022%2048%2014%2044%20C10%2042%208%2046%2012%2049%20C21%2057%2032%2059%2044%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20right%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M52%2039%20C63%2036%2078%2025%2087%2018%20C91%2015%2094%2017%2092%2021%20C84%2034%2070%2043%2054%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M53%2046%20C66%2043%2078%2037%2087%2032%20C91%2030%2093%2033%2090%2037%20C81%2047%2068%2052%2054%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M54%2053%20C66%2051%2075%2048%2083%2044%20C87%2042%2089%2046%2085%2049%20C76%2057%2065%2059%2053%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20feather%20engraved%20lines%20--%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%234a5359%22%20stroke-width%3D%221%22%3E%0A%20%20%3Cpath%20d%3D%22M9%2020%20Q23%2032%2040%2040%20M8%2034%20Q23%2044%2040%2049%20M14%2047%20Q27%2054%2041%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2020%20Q74%2032%2057%2040%20M89%2034%20Q74%2044%2057%2049%20M83%2047%20Q70%2054%2056%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M16%2024l4%205m-7%206%205%205m-1%208%205%203M80%2024l-4%205m7%206-5%205m1%208-5%203%22%2F%3E%0A%20%3C%2Fg%3E%0A%20%3C!--%20pivot%20and%20ornate%20hinge%20--%3E%0A%20%3Cpath%20d%3D%22M44%2043%20C37%2042%2034%2047%2034%2053%20C34%2060%2040%2064%2048%2065%20C56%2064%2062%2060%2062%2053%20C62%2047%2059%2042%2052%2043Z%22%20fill%3D%22url(%23dark)%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%228%22%20fill%3D%22url(%23steel)%22%20stroke%3D%22%23252b30%22%20stroke-width%3D%222%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%223%22%20fill%3D%22%2330383e%22%2F%3E%0A%20%3C!--%20handles%20and%20shanks%20--%3E%0A%20%3Cpath%20d%3D%22M44%2060%20L31%2077%20L26%2082%20M52%2060%20L65%2077%20L70%2082%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E") 48 48, crosshair;
+            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2296%22%20viewBox%3D%220%200%2096%2096%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22steel%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.22%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23f8fafb%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2369737b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e7ecef%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22dark%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23171c20%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23929ba1%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3Cg%20stroke%3D%22%2315191c%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%3E%0A%20%3C!--%20upright%20scissor%20blades%20--%3E%0A%20%3Cpath%20d%3D%22M45%2048%20L40%207%20Q39%203%2042%203%20Q45%203%2046%207%20L51%2048Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M51%2048%20L55%207%20Q56%203%2059%204%20Q62%205%2060%209%20L55%2050Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20left%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M45%2039%20C34%2036%2019%2025%2010%2018%20C6%2015%203%2017%205%2021%20C13%2034%2027%2043%2043%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M44%2046%20C31%2043%2019%2037%2010%2032%20C6%2030%204%2033%207%2037%20C16%2047%2029%2052%2043%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M43%2053%20C31%2051%2022%2048%2014%2044%20C10%2042%208%2046%2012%2049%20C21%2057%2032%2059%2044%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20right%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M52%2039%20C63%2036%2078%2025%2087%2018%20C91%2015%2094%2017%2092%2021%20C84%2034%2070%2043%2054%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M53%2046%20C66%2043%2078%2037%2087%2032%20C91%2030%2093%2033%2090%2037%20C81%2047%2068%2052%2054%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M54%2053%20C66%2051%2075%2048%2083%2044%20C87%2042%2089%2046%2085%2049%20C76%2057%2065%2059%2053%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20feather%20engraved%20lines%20--%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%234a5359%22%20stroke-width%3D%221%22%3E%0A%20%20%3Cpath%20d%3D%22M9%2020%20Q23%2032%2040%2040%20M8%2034%20Q23%2044%2040%2049%20M14%2047%20Q27%2054%2041%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2020%20Q74%2032%2057%2040%20M89%2034%20Q74%2044%2057%2049%20M83%2047%20Q70%2054%2056%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M16%2024l4%205m-7%206%205%205m-1%208%205%203M80%2024l-4%205m7%206-5%205m1%208-5%203%22%2F%3E%0A%20%3C%2Fg%3E%0A%20%3C!--%20pivot%20and%20ornate%20hinge%20--%3E%0A%20%3Cpath%20d%3D%22M44%2043%20C37%2042%2034%2047%2034%2053%20C34%2060%2040%2064%2048%2065%20C56%2064%2062%2060%2062%2053%20C62%2047%2059%2042%2052%2043Z%22%20fill%3D%22url(%23dark)%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%228%22%20fill%3D%22url(%23steel)%22%20stroke%3D%22%23252b30%22%20stroke-width%3D%222%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%223%22%20fill%3D%22%2330383e%22%2F%3E%0A%20%3C!--%20handles%20and%20shanks%20--%3E%0A%20%3Cpath%20d%3D%22M44%2060%20L31%2077%20L26%2082%20M52%2060%20L65%2077%20L70%2082%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E") 48 48, pointer;
+        }
+        html, body { cursor: var(--sifea-scissors-cursor); }
+        a, button, [role="button"], input[type="button"], input[type="submit"], .btn, summary, label[for] {
+            cursor: var(--sifea-scissors-pointer) !important;
+        }
+        input, textarea, select, [contenteditable="true"] { cursor: text !important; }
+        @media (hover: none), (pointer: coarse) {
+            html, body, a, button, [role="button"], .btn { cursor: auto !important; }
+        }
+
+        :root {
+            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23c9ced2%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23747d84%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7f7f7%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M30%2031%2027%205q-.5-3%202-3t3%203l2%2027%22%2F%3E%3Cpath%20d%3D%22M34%2031%2037%205q.5-3%203-2t1%204l-4%2027%22%2F%3E%3Cpath%20d%3D%22M31%2027C23%2024%2014%2016%207%2013c-3-1-5%201-3%204%205%208%2015%2014%2026%2016%22%2F%3E%3Cpath%20d%3D%22M33%2027c8-3%2017-11%2024-14%203-1%205%201%203%204-5%208-15%2014-26%2016%22%2F%3E%3Cpath%20d%3D%22M27%2031C18%2028%2011%2024%206%2022c-3-1-4%201-2%204%205%207%2013%2011%2024%2013%22%2F%3E%3Cpath%20d%3D%22M37%2031c9-3%2016-7%2021-9%203-1%204%201%202%204-5%207-13%2011-24%2013%22%2F%3E%3Cpath%20d%3D%22M25%2036%2014%2043c-5%203-6%209-2%2012%204%203%209%201%2011-3l9-13%22%2F%3E%3Cpath%20d%3D%22m39%2036%2011%207c5%203%206%209%202%2012-4%203-9%201-11-3l-9-13%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2234%22%20r%3D%223.2%22%20fill%3D%22%23e5e8ea%22%2F%3E%3Cpath%20d%3D%22M6%2017q8%203%2015%2010M58%2017q-8%203-15%2010M8%2025q8%203%2014%208M56%2025q-8%203-14%208%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 32 32, auto;
+            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23c9ced2%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23747d84%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7f7f7%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M30%2031%2027%205q-.5-3%202-3t3%203l2%2027%22%2F%3E%3Cpath%20d%3D%22M34%2031%2037%205q.5-3%203-2t1%204l-4%2027%22%2F%3E%3Cpath%20d%3D%22M31%2027C23%2024%2014%2016%207%2013c-3-1-5%201-3%204%205%208%2015%2014%2026%2016%22%2F%3E%3Cpath%20d%3D%22M33%2027c8-3%2017-11%2024-14%203-1%205%201%203%204-5%208-15%2014-26%2016%22%2F%3E%3Cpath%20d%3D%22M27%2031C18%2028%2011%2024%206%2022c-3-1-4%201-2%204%205%207%2013%2011%2024%2013%22%2F%3E%3Cpath%20d%3D%22M37%2031c9-3%2016-7%2021-9%203-1%204%201%202%204-5%207-13%2011-24%2013%22%2F%3E%3Cpath%20d%3D%22M25%2036%2014%2043c-5%203-6%209-2%2012%204%203%209%201%2011-3l9-13%22%2F%3E%3Cpath%20d%3D%22m39%2036%2011%207c5%203%206%209%202%2012-4%203-9%201-11-3l-9-13%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2234%22%20r%3D%223.2%22%20fill%3D%22%23e5e8ea%22%2F%3E%3Cpath%20d%3D%22M6%2017q8%203%2015%2010M58%2017q-8%203-15%2010M8%2025q8%203%2014%208M56%2025q-8%203-14%208%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 32 32, pointer;
+        }
+        html, body { cursor: var(--sifea-scissors-cursor); }
+        a, button, [role="button"], input[type="button"], input[type="submit"], .btn, summary, label[for] {
+            cursor: var(--sifea-scissors-pointer) !important;
+        }
+        input, textarea, select, [contenteditable="true"] { cursor: text !important; }
+        @media (hover: none), (pointer: coarse) {
+            html, body, a, button, [role="button"], .btn { cursor: auto !important; }
+        }
+
+        :root {
+            --navy: #101b2d;
+            --dark-navy: #091321;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --white: #ffffff;
+            --muted: #aaa;
+            --border-gold: rgba(214, 173, 101, 0.3);
+        }
+
+        /* =====================================
+           GENERAL
+        ===================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark-navy);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* =====================================
+           NAVBAR - SAME AS ABOUT PAGE
+        ===================================== */
+
+        .main-navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 13px 0;
+            background: rgba(9, 19, 33, 0.97);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border-gold);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+            transition: all 0.4s ease;
+        }
+
+        .main-navbar.scrolled {
+            padding: 7px 0;
+            background: rgba(9, 19, 33, 0.99);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .navbar-brand img {
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+            border-radius: 50%;
+            filter: drop-shadow(0 0 5px rgba(214, 173, 101, 0.4));
+            transition: 0.4s ease;
+        }
+
+        .navbar-brand:hover img {
+            transform: rotate(10deg) scale(1.1);
+            filter: drop-shadow(0 0 12px var(--gold));
+        }
+
+        .brand-name {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 2px;
+            transition: 0.3s ease;
+        }
+
+        .navbar-brand:hover .brand-name {
+            color: var(--light-gold);
+        }
+
+        .navbar-nav {
+            gap: 12px;
+            align-items: center;
+        }
+
+        .navbar-nav .nav-link {
+            position: relative;
+            padding: 12px 15px !important;
+            color: rgba(255, 255, 255, 0.85) !important;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            transition: 0.3s ease;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: 4px;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transform: translateX(-50%);
+            transition: width 0.35s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 65%;
+        }
+
+        .nav-contact {
+            display: inline-block;
+            padding: 10px 22px !important;
+            color: var(--dark-navy) !important;
+            background: linear-gradient(135deg, var(--gold), var(--light-gold));
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(214, 173, 101, 0.2);
+            transition: 0.3s ease;
+        }
+
+        .nav-contact:hover {
+            color: var(--dark-navy) !important;
+            background: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 7px 22px rgba(214, 173, 101, 0.4);
+        }
+
+        .navbar-toggler {
+            padding: 8px 11px;
+            border: 1px solid rgba(214, 173, 101, 0.5);
+            box-shadow: none !important;
+        }
+
+        .navbar-toggler-icon {
+            filter: brightness(0) saturate(100%) invert(78%) sepia(27%) saturate(610%) hue-rotate(353deg);
+        }
+
+        /* =====================================
+           BACKGROUND
+        ===================================== */
+
+        .page-background {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background:
+                radial-gradient(circle at 10% 15%, rgba(214, 173, 101, .09), transparent 30%),
+                radial-gradient(circle at 90% 70%, rgba(214, 173, 101, .07), transparent 30%),
+                linear-gradient(135deg, var(--dark-navy), var(--navy));
+        }
+
+        .gold-glow {
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            background: rgba(214, 173, 101, .08);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glow-one {
+            top: 20%;
+            left: -150px;
+        }
+
+        .glow-two {
+            right: -150px;
+            bottom: 10%;
+        }
+
+        /* =====================================
+           COMMON SECTIONS
+        ===================================== */
+
+        .section-padding {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            color: var(--gold);
+            font-size: clamp(25px, 4vw, 36px);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 750px;
+            margin: auto;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .gold-line {
+            width: 75px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 18px auto;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* =====================================
+           HERO SECTION
+        ===================================== */
+
+        .page-hero {
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 90px 20px;
+            position: relative;
+            overflow: hidden;
+
+            background:
+                linear-gradient(rgba(9, 19, 33, .88), rgba(9, 19, 33, .95)),
+                url("images/editing-hero.jpg") center/cover no-repeat;
+
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-label {
+            display: inline-block;
+            border: 1px solid var(--border-gold);
+            color: var(--gold);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            margin-bottom: 22px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(30px, 5vw, 55px);
+            font-weight: 900;
+            line-height: 1.3;
+
+            background: linear-gradient(110deg,
+                    #9c702c,
+                    var(--light-gold),
+                    var(--gold),
+                    #fff4d6,
+                    #9c702c);
+
+            background-size: 250% auto;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            animation: goldShine 4s linear infinite, headingReveal 1.2s ease;
+        }
+
+        .hero-content p {
+            color: #c3c8d0;
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 760px;
+            margin: 20px auto 0;
+        }
+
+        /* =====================================
+           INTRODUCTION CARDS
+        ===================================== */
+
+        .intro-card {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            padding: 35px;
+            height: 100%;
+            transition: all .4s ease;
+        }
+
+        .intro-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(214, 173, 101, .12);
+        }
+
+        .intro-card h3 {
+            color: var(--gold);
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+
+        .intro-card p {
+            color: #d0d5dd;
+            font-size: 14px;
+            line-height: 2;
+            margin: 0;
+        }
+
+        .intro-icon {
+            font-size: 35px;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        /* =====================================
+           AWARD HIGHLIGHTS
+        ===================================== */
+
+        .award-highlight {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            height: 100%;
+            transition: all .4s ease;
+        }
+
+        .award-highlight:hover {
+            transform: translateY(-7px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(214, 173, 101, .12);
+        }
+
+        .award-highlight i {
+            font-size: 38px;
+            color: var(--gold);
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .award-highlight h3 {
+            color: var(--light-gold);
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+
+        .award-highlight p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0;
+        }
+
+        /* =====================================
+           NATIONAL AWARD
+        ===================================== */
+
+        .national-section {
+            background: rgba(255, 255, 255, .025);
+            border-top: 1px solid var(--border-gold);
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        .national-card {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            padding: 30px;
+            height: 100%;
+            transition: .35s;
+        }
+
+        .national-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+
+        .national-card h3 {
+            color: var(--gold);
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+
+        .national-card p {
+            color: #d0d5dd;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .award-badge {
+            display: inline-block;
+            padding: 8px 15px;
+            border-radius: 30px;
+            background: rgba(214, 173, 101, .12);
+            color: var(--light-gold);
+            border: 1px solid var(--border-gold);
+            font-size: 11px;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        /* =====================================
+           STATE AWARDS
+        ===================================== */
+
+        .state-card {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            padding: 27px;
+            height: 100%;
+            transition: .35s;
+        }
+
+        .state-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            background: rgba(214, 173, 101, .06);
+        }
+
+        .state-number {
+            color: rgba(214, 173, 101, .4);
+            font-family: 'Cinzel', serif;
+            font-size: 35px;
+            font-weight: 700;
+        }
+
+        .state-card h3 {
+            color: var(--gold);
+            font-size: 19px;
+            margin: 10px 0;
+        }
+
+        .state-card p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0;
+        }
+
+        /* =====================================
+           EDITOR PROFILE CARDS
+        ===================================== */
+
+        .winner-card {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            overflow: hidden;
+            height: 100%;
+            transition: all .4s ease;
+        }
+
+        .winner-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(214, 173, 101, .12);
+        }
+
+        .winner-image {
+            height: 290px;
+            overflow: hidden;
+            background: #172438;
+        }
+
+        .winner-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s;
+        }
+
+        .winner-card:hover .winner-image img {
+            transform: scale(1.06);
+        }
+
+        .winner-content {
+            padding: 24px;
+        }
+
+        .winner-content h3 {
+            color: var(--light-gold);
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .winner-content p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .winner-tag {
+            display: inline-block;
+            font-size: 10px;
+            color: var(--gold);
+            border: 1px solid var(--border-gold);
+            padding: 6px 12px;
+            border-radius: 20px;
+            letter-spacing: 1px;
+        }
+
+        /* =====================================
+           IMAGE MARQUEE
+        ===================================== */
+
+        .marquee-section {
+            padding: 70px 0;
+            overflow: hidden;
+            background: rgba(255, 255, 255, .025);
+            border-top: 1px solid var(--border-gold);
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        .marquee-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .marquee-heading h2 {
+            color: var(--gold);
+            font-size: 27px;
+        }
+
+        .marquee-heading p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .marquee-wrapper {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 20px;
+            animation: marqueeScroll 35s linear infinite;
+        }
+
+        .marquee-wrapper:hover .marquee-track {
+            animation-play-state: paused;
+        }
+
+        .marquee-track img {
+            width: 260px;
+            height: 165px;
+            object-fit: cover;
+            border-radius: 13px;
+            border: 1px solid var(--border-gold);
+            opacity: .85;
+            transition: .3s;
+        }
+
+        .marquee-track img:hover {
+            opacity: 1;
+            border-color: var(--gold);
+            transform: scale(1.03);
+        }
+
+        @keyframes marqueeScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* =====================================
+           TIMELINE
+        ===================================== */
+
+        .history-timeline {
+            max-width: 850px;
+            margin: auto;
+            position: relative;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 0 0 30px 65px;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: 19px;
+            top: 5px;
+            bottom: -5px;
+            width: 2px;
+            background: linear-gradient(var(--gold), transparent);
+        }
+
+        .timeline-item:last-child::before {
+            display: none;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 10px;
+            top: 5px;
+            width: 20px;
+            height: 20px;
+            background: var(--gold);
+            border: 5px solid var(--navy);
+            border-radius: 50%;
+            box-shadow: 0 0 0 1px var(--gold);
+            z-index: 1;
+        }
+
+        .timeline-content {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 14px;
+            padding: 22px;
+            transition: .35s;
+        }
+
+        .timeline-content:hover {
+            transform: translateX(5px);
+            border-color: var(--gold);
+        }
+
+        .timeline-content h3 {
+            color: var(--gold);
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .timeline-content p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0;
+        }
+
+        /* =====================================
+           QUOTE
+        ===================================== */
+
+        .quote-box {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            padding: 40px 30px;
+            background: rgba(214, 173, 101, .07);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+        }
+
+        .quote-box i {
+            font-size: 35px;
+            color: var(--gold);
+        }
+
+        .quote-box p {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(17px, 2.5vw, 23px);
+            color: var(--light-gold);
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .main-footer {
+            background: #060e19;
+            border-top: 1px solid var(--border-gold);
+            padding: 55px 0 20px;
+        }
+
+        .footer-brand {
+            color: var(--gold);
+            font-family: 'Cinzel', serif;
+            font-size: 23px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .main-footer p,
+        .main-footer li {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .main-footer h5 {
+            color: var(--light-gold);
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        .main-footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .main-footer ul li {
+            margin-bottom: 9px;
+        }
+
+        .main-footer a {
+            color: var(--muted);
+            transition: .3s;
+        }
+
+        .main-footer a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .1);
+            margin-top: 35px;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+            font-size: 12px;
+        }
+
+        /* =====================================
+           REVEAL ANIMATION
+        ===================================== */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =====================================
+           ANIMATIONS
+        ===================================== */
+
+        @keyframes goldShine {
+            0% {
+                background-position: 200% center;
+            }
+
+            100% {
+                background-position: -200% center;
+            }
+        }
+
+        @keyframes headingReveal {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+                letter-spacing: 12px;
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =====================================
+           RESPONSIVE NAVBAR
+        ===================================== */
+
+        @media (max-width: 991px) {
+
+            .navbar-collapse {
+                padding: 15px;
+                margin-top: 15px;
+                background: var(--dark-navy);
+                border: 1px solid var(--border-gold);
+                border-radius: 12px;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+            }
+
+            .navbar-nav {
+                align-items: stretch;
+                gap: 5px;
+            }
+
+            .navbar-nav .nav-link {
+                padding: 12px 15px !important;
+            }
+
+            .navbar-nav .nav-link::after {
+                display: none;
+            }
+
+            .navbar-nav .nav-link:hover,
+            .navbar-nav .nav-link.active {
+                background: rgba(214, 173, 101, .1);
+                border-radius: 7px;
+            }
+
+            .nav-contact {
+                display: block;
+                margin-top: 10px;
+                text-align: center;
+            }
+        }
+
+        /* =====================================
+           TABLET
+        ===================================== */
+
+        @media (max-width: 768px) {
+
+            .section-padding {
+                padding: 60px 0;
+            }
+
+            .page-hero {
+                min-height: 380px;
+                padding: 70px 18px;
+            }
+
+            .winner-image {
+                height: 260px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+            }
+        }
+
+        /* =====================================
+           MOBILE
+        ===================================== */
+
+        @media (max-width: 480px) {
+
+            .section-padding {
+                padding: 45px 0;
+            }
+
+            .page-hero {
+                min-height: 350px;
+                padding: 60px 15px;
+            }
+
+            .hero-label {
+                font-size: 9px;
+                letter-spacing: 1px;
+            }
+
+            .hero-content p {
+                font-size: 13px;
+            }
+
+            .intro-card,
+            .national-card,
+            .state-card {
+                padding: 20px;
+            }
+
+            .winner-image {
+                height: 240px;
+            }
+
+            .marquee-track img {
+                width: 210px;
+                height: 140px;
+            }
+
+            .brand-name {
+                font-size: 16px;
+                letter-spacing: 1px;
+            }
+
+            .navbar-brand {
+                gap: 8px;
+            }
+
+            .navbar-brand img {
+                width: 43px;
+                height: 43px;
+            }
+
+            .timeline-item {
+                padding-left: 48px;
+            }
+
+            .timeline-item::before {
+                left: 18px;
+            }
+
+            .timeline-dot {
+                left: 9px;
+            }
+        }
+
+        /* =====================================
+           REDUCED MOTION
+        ===================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+     
+        /* =====================================
+           RESPONSIVE LAYOUT - DESKTOP, TABLET & MOBILE
+           Shared safety rules across all SIFEA pages
+        ===================================== */
+        html, body {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        img, video, iframe, svg {
+            max-width: 100%;
+        }
+
+        .container, .container-fluid {
+            width: 100%;
+        }
+
+        .card-container,
+        .history-info-grid {
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+        }
+
+        .history-table-wrapper,
+        .table-wrapper {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .history-table,
+        .award-table {
+            min-width: 620px;
+        }
+
+        @media (max-width: 991.98px) {
+            .container {
+                max-width: 100%;
+            }
+
+            .main-navbar .navbar-collapse {
+                max-height: calc(100vh - 76px);
+                overflow-y: auto;
+            }
+
+            .hero, .page-hero {
+                min-height: 60vh;
+                padding: 56px 20px;
+            }
+
+            .hero-content {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .card-container {
+                gap: 22px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            section {
+                scroll-margin-top: 76px;
+            }
+
+            .hero, .page-hero {
+                min-height: auto;
+                padding: 58px 16px;
+            }
+
+            .hero h1, .page-hero h1 {
+                font-size: clamp(1.8rem, 7vw, 2.8rem);
+                line-height: 1.2;
+                overflow-wrap: anywhere;
+            }
+
+            .hero p, .page-hero p {
+                font-size: 0.95rem;
+            }
+
+            .card-container,
+            .history-info-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .advanced-card,
+            .winner-card,
+            .history-card,
+            .intro-card,
+            .national-card,
+            .state-card {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .row {
+                --bs-gutter-x: 1.25rem;
+            }
+
+            .table-wrapper,
+            .history-table-wrapper {
+                border-radius: 12px;
+            }
+
+            .section-padding {
+                padding-top: 48px;
+                padding-bottom: 48px;
+            }
+
+            .navbar-brand {
+                min-width: 0;
+                max-width: calc(100% - 65px);
+            }
+
+            .brand-name {
+                font-size: clamp(14px, 3.6vw, 19px);
+                letter-spacing: 1px;
+                overflow-wrap: anywhere;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+
+            .container,
+            .container-fluid {
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            .hero, .page-hero {
+                padding: 46px 14px;
+            }
+
+            .hero h1, .page-hero h1 {
+                font-size: clamp(1.6rem, 8vw, 2.2rem);
+            }
+
+            .hero-logo {
+                max-width: min(78vw, 260px);
+                height: auto;
+            }
+
+            .advanced-card-body,
+            .winner-content {
+                padding: 18px;
+            }
+
+            .btn, button {
+                max-width: 100%;
+                white-space: normal;
+            }
+
+            .navbar-brand img {
+                width: 42px;
+                height: 42px;
+            }
+        }
+
+        @media (hover: none) and (pointer: coarse) {
+            .advanced-card:hover,
+            .winner-card:hover,
+            .history-card:hover {
+                transform: none;
+            }
+        }
+
+</style>
+</head>
+
+<body>
+
+    <div class="page-background"></div>
+    <div class="gold-glow glow-one"></div>
+    <div class="gold-glow glow-two"></div>
+
+    <!-- =====================================
+         NAVBAR - SAME AS ABOUT PAGE
+    ===================================== -->
+
+    <nav class="navbar navbar-expand-lg main-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+
+                <img src="./sifea logo.jpg" alt="SIFEA Logo">
+
+                <span class="brand-name">SIFEA</span>
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aw.html">National Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mem.html">Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-contact" href="contact.html">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- =====================================
+         HERO
+    ===================================== -->
+
+    <header class="page-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                THE ART & HERITAGE OF FILM EDITING
+            </span>
+
+            <h1>National Award Winner</h1>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Celebrating the creative minds behind the edit.
+                Discover the history of Indian film editing, the prestigious
+                National Film Awards, State Film Awards and the editors
+                whose contribution has shaped Indian cinema.
+            </p>
+
+        </div>
+
+    </header>
+
+    <!-- =====================================
+         INTRODUCTION
+    ===================================== -->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">THE CRAFT BEHIND CINEMA</span>
+
+                <h2>Film Editing in Indian Cinema</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    Film editing is one of the most essential creative
+                    disciplines in filmmaking. Through rhythm, timing,
+                    continuity and storytelling, editors transform
+                    individual shots into a meaningful cinematic experience.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-6 reveal">
+
+                    <div class="intro-card">
+
+                        <div class="intro-icon">
+                            <i class="bi bi-film"></i>
+                        </div>
+
+                        <h3>The Art of Editing</h3>
+
+                        <p>
+                            Editing gives a film its rhythm, emotion and
+                            narrative structure. An editor carefully selects,
+                            arranges and connects shots to create a seamless
+                            experience for the audience. The editor's work
+                            influences the pace, mood and storytelling of
+                            every film.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 reveal">
+
+                    <div class="intro-card">
+
+                        <div class="intro-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+
+                        <h3>Recognising Excellence</h3>
+
+                        <p>
+                            National and State Film Awards recognise the
+                            technical excellence and creative contribution
+                            of film editors. These honours celebrate the
+                            people whose work often remains behind the
+                            screen but is essential to the success of cinema.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- =====================================
+         EDITOR LEGENDS
+    ===================================== -->
+
+    <section class="section-padding national-section" id="editor-legends">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">MASTERS OF THE EDITING ROOM</span>
+
+                <h2>Indian Film Editing Legends</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    Celebrating notable Indian film editors whose
+                    creative work has contributed to the development
+                    of Indian cinema.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="winner-card">
+                        <div class="winner-image">
+                            <img src="./member img/sreekar" alt="A. Sreekar Prasad" loading="lazy">
+                        </div>
+                        <div class="winner-content">
+                            <h3>A. Sreekar Prasad</h3>
+                            <p>
+                                An acclaimed Indian film editor
+                                known for his work across several
+                                Indian languages and film industries.
+                            </p>
+                            <span class="winner-tag">NATIONAL FILM EDITOR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="winner-card">
+                        <div class="winner-image">
+                            <img src="./member img/lenin 2.avif" alt="B. Lenin" loading="lazy">
+                        </div>
+                        <div class="winner-content">
+                            <h3>B. Lenin</h3>
+                            <p>
+                                A respected editor and filmmaker
+                                associated with significant
+                                contributions to Indian cinema.
+                            </p>
+                            <span class="winner-tag">EDITOR & FILMMAKER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="winner-card">
+                        <div class="winner-image">
+                            <img src="./member img/vijay" alt="V. T. Vijayan" loading="lazy">
+                        </div>
+                        <div class="winner-content">
+                            <h3>V. T. Vijayan</h3>
+                            <p>
+                                A prominent Indian film editor
+                                recognised for his contribution
+                                to South Indian cinema.
+                            </p>
+                            <span class="winner-tag">FILM EDITOR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="winner-card">
+                        <div class="winner-image">
+                            <img src="./member img/suresh" alt="Suresh Urs" loading="lazy">
+                        </div>
+                        <div class="winner-content">
+                            <h3>Suresh Urs</h3>
+                            <p>
+                                An established film editor
+                                associated with the Indian
+                                film industry and its technical craft.
+                            </p>
+                            <span class="winner-tag">FILM EDITOR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="winner-card">
+                        <div class="winner-image">
+                            <img src="./member img/renu" alt="Renu Saluja" loading="lazy">
+                        </div>
+                        <div class="winner-content">
+                            <h3>Renu Saluja</h3>
+                            <p>
+                                A highly regarded Indian film editor
+                                remembered for her influential
+                                contribution to Indian filmmaking.
+                            </p>
+                            <span class="winner-tag">LEGENDARY FILM EDITOR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="winner-card">
+                        <div class="winner-image">
+                            <img src="./member img/kishore" alt="Kishore Te" loading="lazy">
+                        </div>
+                        <div class="winner-content">
+                            <h3>Kishore Te</h3>
+                            <p>
+                                A film editor associated with
+                                South Indian cinema and
+                                recognised for his editing work.
+                            </p>
+                            <span class="winner-tag">FILM EDITOR</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- =====================================
+         AWARD HIGHLIGHTS
+    ===================================== -->
+
+    <section class="section-padding pt-0">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">RECOGNITION & ACHIEVEMENT</span>
+
+                <h2>Major Film Editing Awards</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    Different award platforms across India honour
+                    outstanding achievements in film editing.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="award-highlight">
+                        <i class="bi bi-trophy"></i>
+                        <h3>National Film Award</h3>
+                        <p>
+                            India's national-level recognition for
+                            outstanding achievement in film editing.
+                            The Best Editing award has been presented
+                            since 1976.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="award-highlight">
+                        <i class="bi bi-star"></i>
+                        <h3>Tamil Nadu State Awards</h3>
+                        <p>
+                            Recognition of outstanding editing
+                            contributions in Tamil cinema and
+                            the Tamil film industry.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="award-highlight">
+                        <i class="bi bi-award"></i>
+                        <h3>Kerala State Awards</h3>
+                        <p>
+                            Celebrating creative and technical
+                            excellence in Malayalam cinema,
+                            including film editing.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 reveal">
+                    <div class="award-highlight">
+                        <i class="bi bi-film"></i>
+                        <h3>Other State Awards</h3>
+                        <p>
+                            Andhra Pradesh and Karnataka also
+                            recognise achievements in their
+                            respective film industries.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         NATIONAL AWARD
+    ===================================== -->
+
+    <section class="section-padding national-section" id="national-award">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">NATIONAL RECOGNITION</span>
+
+                <h2>National Film Award for Best Editing</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    A prestigious national honour recognising
+                    exceptional craftsmanship in Indian filmmaking.
+                </p>
+
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+
+                <div class="col-lg-7 reveal">
+
+                    <div class="national-card">
+
+                        <span class="award-badge">
+                            ESTABLISHED IN 1976
+                        </span>
+
+                        <h3>Rajat Kamal Recognition</h3>
+
+                        <p>
+                            The National Film Award for Best Editing
+                            recognises outstanding achievement in
+                            the art and craft of film editing.
+                            The award has been presented nationally
+                            since 1976 and forms an important part
+                            of India's film-award history.
+                        </p>
+
+                        <p>
+                            The award is associated with the National
+                            Film Awards, presented under the Government
+                            of India's national film-award system.
+                            Its recognition celebrates the editor's
+                            contribution to a film's structure,
+                            continuity, rhythm and storytelling.
+                        </p>
+
+                        <p>
+                            The Rajat Kamal is the prestigious
+                            recognition associated with this
+                            national award category.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5 reveal">
+
+                    <div class="national-card">
+
+                        <h3>Why Editing Matters</h3>
+
+                        <p>
+                            <i class="bi bi-check-circle-fill" style="color:var(--gold)"></i>
+                            Creating narrative flow and continuity.
+                        </p>
+
+                        <p>
+                            <i class="bi bi-check-circle-fill" style="color:var(--gold)"></i>
+                            Establishing rhythm, timing and pace.
+                        </p>
+
+                        <p>
+                            <i class="bi bi-check-circle-fill" style="color:var(--gold)"></i>
+                            Building emotional impact through visuals.
+                        </p>
+
+                        <p>
+                            <i class="bi bi-check-circle-fill" style="color:var(--gold)"></i>
+                            Transforming raw footage into storytelling.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         STATE AWARDS
+    ===================================== -->
+
+    <section class="section-padding" id="state-awards">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">REGIONAL RECOGNITION</span>
+
+                <h2>State Film Awards</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    State-level awards have played an important role
+                    in recognising the editors and technicians who
+                    contribute to regional Indian cinema.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 reveal">
+                    <div class="state-card">
+                        <div class="state-number">01</div>
+                        <h3>Tamil Nadu State Film Awards</h3>
+                        <p>
+                            Tamil Nadu's film-award tradition
+                            recognises contributions to Tamil cinema.
+                            Film editing is an important technical
+                            discipline within this recognition.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="state-card">
+                        <div class="state-number">02</div>
+                        <h3>Kerala State Film Awards</h3>
+                        <p>
+                            The Kerala State Film Awards celebrate
+                            achievements in Malayalam cinema,
+                            recognising the creative work of film
+                            professionals, including editors.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="state-card">
+                        <div class="state-number">03</div>
+                        <h3>Andhra Pradesh Awards</h3>
+                        <p>
+                            Telugu cinema has a long history of
+                            technical innovation and creative
+                            filmmaking. State-level honours
+                            recognise excellence across film crafts.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal">
+                    <div class="state-card">
+                        <div class="state-number">04</div>
+                        <h3>Karnataka State Film Awards</h3>
+                        <p>
+                            Karnataka's film-award tradition
+                            recognises achievements in Kannada
+                            cinema, including the important
+                            contribution of film editors.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         IMAGE MARQUEE
+    ===================================== -->
+
+    <section class="marquee-section">
+
+        <div class="container">
+
+            <div class="marquee-heading reveal">
+
+                <span class="eyebrow">A VISUAL COLLECTION</span>
+
+                <h2>Celebrating the Art of Editing</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    Moments, memories and milestones from the world
+                    of Indian filmmaking.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="marquee-wrapper">
+
+            <div class="marquee-track">
+
+                <!-- FIRST SET -->
+
+                <img src="./member img/e ragav.jpg" alt="Film editing studio" loading="lazy">
+                <img src="./member img/lenin 2.avif" alt="Film editor working" loading="lazy">
+                <img src="./member img/richard cevin.jpg" alt="Cinema camera" loading="lazy">
+                <img src="./member img/gopi president.jpg" alt="Film reel" loading="lazy">
+                <img src="./member img/renu" alt="A. Sreekar Prasad" loading="lazy">
+                <img src="./member img/sreekar" alt="B. Lenin" loading="lazy">
+                <img src="./member img/vijay" alt="V. T. Vijayan" loading="lazy">
+
+                <!-- DUPLICATE SET -->
+
+                <img src="./member img/e ragav.jpg" alt="" aria-hidden="true">
+                <img src="./member img/lenin 2.avif" alt="" aria-hidden="true">
+                <img src="./member img/suresh" alt="" aria-hidden="true">
+                <img src="./member img/shankar k.jpg" alt="" aria-hidden="true">
+                <img src="./member img/renu" alt="" aria-hidden="true">
+                <img src="./member img/kishore" alt="" aria-hidden="true">
+                <img src="./member img/shankar k.jpg" alt="" aria-hidden="true">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         HISTORY TIMELINE
+    ===================================== -->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">A LEGACY OF EXCELLENCE</span>
+
+                <h2>The Journey of Film Editing Recognition</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    The recognition of editing as an essential
+                    filmmaking craft has grown through national
+                    and regional award platforms.
+                </p>
+
+            </div>
+
+            <div class="history-timeline">
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>1976 – National Recognition</h3>
+                        <p>
+                            The National Film Award for Best Editing
+                            began recognising excellence in film
+                            editing at the national level.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Regional Award Traditions</h3>
+                        <p>
+                            State film-award platforms across
+                            Tamil Nadu, Kerala, Andhra Pradesh
+                            and Karnataka have recognised
+                            achievements in their regional
+                            film industries.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Today – A Growing Craft</h3>
+                        <p>
+                            Digital technology, new storytelling
+                            methods and evolving production
+                            techniques continue to expand the
+                            possibilities of film editing.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         QUOTE
+    ===================================== -->
+
+    <section class="section-padding pt-0">
+
+        <div class="container">
+
+            <div class="quote-box reveal">
+
+                <i class="bi bi-quote"></i>
+
+                <p>
+                    "Editing is not simply joining images together.
+                    It is the art of creating emotion, rhythm
+                    and meaning through every cut."
+                </p>
+
+                <div class="gold-line"></div>
+
+                <span class="eyebrow">THE ART OF FILM EDITING</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         FOOTER
+    ===================================== -->
+
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+
+                    <div class="footer-brand">SIFEA</div>
+
+                    <p>
+                        Southern Indian Film Editors Association
+                        celebrates the art, heritage and professional
+                        contribution of film editors in the South
+                        Indian film industry.
+                    </p>
+
+                </div>
+
+                <div class="col-6 col-lg-3">
+
+                    <h5>Quick Links</h5>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About SIFEA</a></li>
+                        <li><a href="aw.html">Award Winners</a></li>
+                        <li><a href="members.html">Members</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-6 col-lg-4">
+
+                    <h5>Explore SIFEA</h5>
+
+                    <ul>
+                        <li><a href="#national-award">National Film Awards</a></li>
+                        <li><a href="#state-awards">State Film Awards</a></li>
+                        <li><a href="#editor-legends">Editing Legends</a></li>
+                        <li><a href="contact.html">Contact Association</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 <span style="color:var(--gold)">SIFEA</span> –
+                    Southern Indian Film Editors Association.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- =====================================
+         BOOTSTRAP JAVASCRIPT
+    ===================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =====================================
+         NAVBAR + SCROLL REVEAL
+    ===================================== -->
+
+    <script>
 
         document.addEventListener("DOMContentLoaded", function () {
 
