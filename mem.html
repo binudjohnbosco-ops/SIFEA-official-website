@@ -1093,6 +1093,75 @@
     .main-navbar .navbar-nav .nav-link, .navbar.fixed-top .navbar-nav .nav-link { padding: 10px 12px !important; }
 }
 </style>
+
+<style id="sifea-navbar-final-fix">
+/* SIFEA shared navigation: keep every page link visible */
+nav.navbar .navbar-collapse { min-width: 0; }
+nav.navbar .navbar-nav {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(0px, .45vw, 7px);
+    min-width: 0;
+}
+nav.navbar .navbar-nav > .nav-item {
+    display: list-item !important;
+    flex: 0 0 auto;
+    visibility: visible !important;
+}
+nav.navbar .navbar-nav > .nav-item > .nav-link,
+nav.navbar .navbar-nav > .nav-item > .nav-contact,
+nav.navbar .navbar-nav > .nav-item > .contact-btn {
+    display: block !important;
+    visibility: visible !important;
+    white-space: nowrap;
+}
+@media (min-width: 992px) {
+    nav.navbar > .container {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+    }
+    nav.navbar .navbar-collapse {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    nav.navbar .navbar-nav > .nav-item > .nav-link {
+        font-size: clamp(11px, .9vw, 13px);
+        padding-left: clamp(5px, .65vw, 10px) !important;
+        padding-right: clamp(5px, .65vw, 10px) !important;
+    }
+    nav.navbar .navbar-brand { flex: 0 0 auto; }
+}
+@media (max-width: 991.98px) {
+    nav.navbar .navbar-collapse {
+        width: 100%;
+        flex-basis: 100%;
+        margin-top: 12px;
+        max-height: calc(100vh - 85px);
+        overflow-y: auto;
+    }
+    nav.navbar .navbar-nav {
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 4px;
+        width: 100%;
+    }
+    nav.navbar .navbar-nav > .nav-item {
+        display: block !important;
+        width: 100%;
+    }
+    nav.navbar .navbar-nav > .nav-item > a {
+        width: 100%;
+        white-space: normal;
+        text-align: left;
+    }
+}
+</style>
+
 </head>
 
 <body>
