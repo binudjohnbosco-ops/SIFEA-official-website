@@ -1250,6 +1250,15 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
         }
     </style>
 
+
+<style>
+/* Ensure the developer credit is visible on every page */
+.main-footer .developer-credit-wrap{display:flex!important;visibility:visible!important;opacity:1!important;width:100%!important;max-width:100%!important;min-height:1px!important;position:relative!important;z-index:5!important;justify-content:center!important;align-items:center!important;}
+.main-footer .developer-credit-card{display:flex!important;visibility:visible!important;opacity:1!important;max-width:760px!important;width:100%!important;margin:0 auto!important;}
+.main-footer .developer-credit-info{display:block!important;visibility:visible!important;opacity:1!important;}
+@media(max-width:575px){.main-footer .developer-credit-card{flex-direction:column!important;text-align:center!important;}}
+</style>
+
 </head>
 
 <body>
@@ -1994,13 +2003,7 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
 
     <footer class="main-footer">
 
-        <p>
-            &copy; 2026 <span>SIFEA</span>.
-            All Rights Reserved.
-        </p>
-
-    
-    <div class="developer-credit-wrap">
+        <div class="developer-credit-wrap">
         <div class="developer-credit-card">
             <img src="john%202.jpeg" alt="John Bosco - Website Developer" class="developer-credit-photo">
             <div class="developer-credit-info">
@@ -2020,6 +2023,14 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
             </div>
         </div>
     </div>
+
+        <p>
+            &copy; 2026 <span>SIFEA</span>.
+            All Rights Reserved.
+        </p>
+
+    
+    
 
 </footer>
 
