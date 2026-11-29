@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIFEA Members | Southern Indian Film Editors Association</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #101b2d;
+            --dark-navy: #091321;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --white: #fff;
+            --text: #263448;
+            --muted: #aaa;
+            --border-gold: rgba(214, 173, 101, .3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark-navy);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: rgba(9, 19, 33, .94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-gold);
+            padding: 13px 0;
+            transition: .3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 8px 0;
+            background: rgba(9, 19, 33, .98);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, .3);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--light-gold) !important;
+            font-family: 'Cinzel', serif;
+            font-size: 23px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .navbar-brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            color: #eee !important;
+            font-size: 13px;
+            font-weight: 500;
+            margin: 0 8px;
+            position: relative;
+            transition: .3s ease;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 2px;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: .3s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 100%;
+        }
+
+        .contact-btn {
+            background: var(--gold);
+            color: var(--dark-navy) !important;
+            border-radius: 30px;
+            padding: 9px 20px !important;
+            font-weight: 700 !important;
+        }
+
+        .contact-btn:hover {
+            background: var(--light-gold);
+        }
+
+        .contact-btn::after {
+            display: none;
+        }
+
+        .navbar-toggler {
+            border-color: var(--gold);
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 0 .15rem rgba(214, 173, 101, .3);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* MAIN SECTION */
+
+        .sifea-history {
+            min-height: 100vh;
+            padding: 150px 0 90px;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 15% 15%, rgba(214, 173, 101, .09), transparent 30%),
+                radial-gradient(circle at 85% 75%, rgba(214, 173, 101, .07), transparent 30%),
+                linear-gradient(135deg, var(--dark-navy), var(--navy), #101820);
+        }
+
+        .sifea-history::before,
+        .sifea-history::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: rgba(214, 173, 101, .04);
+            filter: blur(70px);
+            pointer-events: none;
+        }
+
+        .sifea-history::before {
+            top: 10%;
+            left: -150px;
+        }
+
+        .sifea-history::after {
+            bottom: 5%;
+            right: -150px;
+        }
+
+        .section-heading {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-heading h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(30px, 5vw, 48px);
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--light-gold);
+            margin-bottom: 15px;
+            background: linear-gradient(90deg,
+                    #b78c47,
+                    #fff0c8,
+                    #d6ad65,
+                    #fff0c8,
+                    #b78c47);
+            background-size: 200% auto;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShine 5s linear infinite;
+        }
+
+        @keyframes goldShine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        .heading-line {
+            width: 90px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0 auto 18px;
+            border-radius: 5px;
+        }
+
+        .section-heading p {
+            color: #c5cbd3;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* HORIZONTAL MEMBER CARDS */
+
+        .members-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .member-card {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            padding: 20px;
+            min-height: 190px;
+            background: linear-gradient(135deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .2);
+            position: relative;
+            overflow: hidden;
+            transition: .4s ease;
+            opacity: 0;
+            transform: translateY(35px);
+        }
+
+        .member-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .member-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 70%;
+            height: 100%;
+            background: linear-gradient(100deg,
+                    transparent,
+                    rgba(255, 255, 255, .06),
+                    transparent);
+            transform: skewX(-20deg);
+            transition: .7s ease;
+        }
+
+        .member-card:hover::before {
+            left: 150%;
+        }
+
+        .member-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .35);
+        }
+
+        .member-photo {
+            width: 125px;
+            height: 150px;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .member-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid var(--gold);
+            display: block;
+            transition: .4s ease;
+        }
+
+        .member-card:hover .member-photo img {
+            transform: scale(1.035);
+            border-color: var(--light-gold);
+        }
+
+        .member-info {
+            position: relative;
+            z-index: 1;
+            min-width: 0;
+        }
+
+        .member-info h3 {
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .member-role {
+            display: inline-block;
+            color: var(--gold);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .member-info p {
+            color: #c5cbd3;
+            font-size: 12px;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        .member-number {
+            color: var(--gold) !important;
+            margin-top: 8px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #060d17;
+            border-top: 1px solid var(--border-gold);
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        footer p {
+            color: #aaa;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        footer span {
+            color: var(--gold);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 991px) {
+            .navbar-collapse {
+                padding-top: 15px;
+            }
+
+            .navbar-nav .nav-link {
+                display: inline-block;
+                margin: 7px 0;
+            }
+
+            .members-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sifea-history {
+                padding-top: 130px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar-brand {
+                font-size: 17px;
+                letter-spacing: 1px;
+            }
+
+            .navbar-brand img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .sifea-history {
+                padding: 120px 0 60px;
+            }
+
+            .section-heading {
+                margin-bottom: 35px;
+            }
+
+            .member-card {
+                gap: 14px;
+                padding: 13px;
+                min-height: 145px;
+            }
+
+            .member-photo {
+                width: 95px;
+                height: 120px;
+            }
+
+            .member-info h3 {
+                font-size: 15px;
+                margin-bottom: 7px;
+            }
+
+            .member-role {
+                font-size: 9px;
+                margin-bottom: 6px;
+            }
+
+            .member-info p {
+                font-size: 10px;
+                line-height: 1.6;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .member-card {
+                gap: 10px;
+                padding: 10px;
+            }
+
+            .member-photo {
+                width: 80px;
+                height: 105px;
+            }
+
+            .member-info h3 {
+                font-size: 13px;
+            }
+        }
+
+        /* REDUCED MOTION */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="./sifea logo.jpg" alt="SIFEA Logo">
+                <span>SIFEA</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aw.html">National Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mem.html">Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="members.html">Members</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link contact-btn" href="cont.html">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- MEMBERS SECTION -->
+
+    <section class="sifea-history">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <h1>OUR MEMBERS</h1>
+                <div class="heading-line"></div>
+                <p>Meet the Members of Southern Indian Film Editors Association</p>
+            </div>
+
+
+            <div class="members-grid">
+
+                <!-- MEMBER 01 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/don.jpg" alt="Member 1">
+                    </div>
+                    <div class="member-info">
+                        <h3>BIJU . V . DON BOSCO</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Membership No: 375</p>
+                        <p class="member-number">Enrolled on: 11.01.2014</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 02 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-02.jpg" alt="Member 2">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 02</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 02</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 03 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-03.jpg" alt="Member 3">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 03</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 03</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 04 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-04.jpg" alt="Member 4">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 04</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 04</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 05 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-05.jpg" alt="Member 5">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 05</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 05</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 06 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-06.jpg" alt="Member 6">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 06</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 06</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 07 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-07.jpg" alt="Member 7">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 07</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 07</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 08 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-08.jpg" alt="Member 8">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 08</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 08</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 09 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-09.jpg" alt="Member 9">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 09</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 09</p>
+                    </div>
+                </div>
+
+                <!-- MEMBER 10 -->
+                <div class="member-card">
+                    <div class="member-photo">
+                        <img src="./member img/member-10.jpg" alt="Member 10">
+                    </div>
+                    <div class="member-info">
+                        <h3>Member Name 10</h3>
+                        <span class="member-role">Association Member</span>
+                        <p>Southern Indian Film Editors Association.</p>
+                        <p class="member-number">Member No: 10</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>
+            © 2026 <span>SIFEA</span> – Southern Indian Film Editors Association.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener("scroll", function () {
+            const navbar = document.querySelector(".navbar");
+
+            if (window.scrollY > 40) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
+            }
+        });
+
+        // Reveal member cards on scroll
+        const cards = document.querySelectorAll(".member-card");
+
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12
+        });
+
+        cards.forEach(function (card) {
+            observer.observe(card);
+        });
+
+        // Close mobile menu after selecting a link
+        document.querySelectorAll(".navbar-nav .nav-link").forEach(function (link) {
+            link.addEventListener("click", function () {
+                const menu = document.querySelector("#mainNavbar");
+
+                if (menu.classList.contains("show")) {
+                    bootstrap.Collapse.getOrCreateInstance(menu).hide();
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
