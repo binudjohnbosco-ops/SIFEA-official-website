@@ -595,6 +595,120 @@
         }
 
         /* =====================================
+           SOCIAL MEDIA PANEL
+        ===================================== */
+
+        .social-panel {
+            max-width: 760px;
+            margin: 65px auto 5px;
+            padding: 32px 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(214, 173, 101, 0.55);
+            border-radius: 20px;
+            background: linear-gradient(135deg, rgba(23, 40, 59, 0.96), rgba(9, 19, 33, 0.98));
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.28);
+        }
+
+        .social-panel::before {
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            top: -115px;
+            right: -55px;
+            border-radius: 50%;
+            background: rgba(214, 173, 101, 0.12);
+            filter: blur(8px);
+            pointer-events: none;
+        }
+
+        .social-panel h2 {
+            position: relative;
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: clamp(20px, 3vw, 27px);
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 9px;
+        }
+
+        .social-panel p {
+            position: relative;
+            color: #b9c1cc;
+            font-size: 13px;
+            margin-bottom: 23px;
+        }
+
+        .social-links {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 11px;
+            min-width: 175px;
+            padding: 12px 22px;
+            color: var(--light-gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            border: 1px solid rgba(214, 173, 101, 0.55);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.045);
+            transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .social-link svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+            flex: 0 0 auto;
+        }
+
+        .social-link:hover {
+            color: var(--dark-navy);
+            background: linear-gradient(135deg, var(--gold), var(--light-gold));
+            transform: translateY(-5px);
+            box-shadow: 0 10px 24px rgba(214, 173, 101, 0.22);
+        }
+
+        .social-link.instagram-placeholder {
+            opacity: 0.8;
+            cursor: default;
+        }
+
+        .social-link.instagram-placeholder:hover {
+            color: var(--light-gold);
+            background: rgba(255, 255, 255, 0.045);
+            transform: none;
+            box-shadow: none;
+        }
+
+        @media (max-width: 520px) {
+            .social-panel {
+                margin-top: 45px;
+                padding: 27px 17px;
+            }
+
+            .social-links {
+                flex-direction: column;
+            }
+
+            .social-link {
+                width: 100%;
+            }
+        }
+
+        /* =====================================
            FOOTER
         ===================================== */
 
@@ -921,7 +1035,7 @@
 
             <a class="navbar-brand" href="index.html">
 
-                <img src="./sifea logo.jpg" alt="SIFEAF Logo">
+                <img src="./sifea logo.jpg" alt="SIFEA Logo">
 
                 <span class="brand-name">SIFEA</span>
 
@@ -979,7 +1093,7 @@
 
             <div class="hero-logo-wrapper">
 
-                <img src="./sifea logo.jpg" alt="SIFEAF Official Logo" class="hero-logo">
+                <img src="./sifea logo.jpg" alt="SIFEA Official Logo" class="hero-logo">
 
             </div>
 
@@ -1602,6 +1716,30 @@
 
         </div>
 
+        <!-- SOCIAL MEDIA LINKS -->
+        <div class="social-panel">
+            <h2>CONNECT WITH SIFEA</h2>
+            <p>Follow us and stay connected with the SIFEA community.</p>
+
+            <div class="social-links">
+                <a class="social-link" href="https://www.facebook.com/61555663181142/?locale=ca_ES"
+                    target="_blank" rel="noopener noreferrer" aria-label="Visit SIFEA on Facebook">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v2H7v3.2h2.8V21h3.7z"/>
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+
+                <a class="social-link instagram-placeholder" href="#" aria-label="Instagram link to be added soon"
+                    aria-disabled="true" onclick="return false;">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/>
+                    </svg>
+                    <span>Instagram — Coming Soon</span>
+                </a>
+            </div>
+        </div>
+
     </section>
 
 
@@ -1612,7 +1750,7 @@
     <footer class="main-footer">
 
         <p>
-            &copy; 2026 <span>SIFEAF</span>.
+            &copy; 2026 <span>SIFEA</span>.
             All Rights Reserved.
         </p>
 
