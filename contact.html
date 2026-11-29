@@ -1178,6 +1178,37 @@
             }
         }
     </style>
+
+<style>
+/* Navbar visibility and responsive spacing fix */
+.main-navbar .navbar-nav,
+.navbar.fixed-top .navbar-nav {
+    flex-wrap: nowrap;
+}
+.main-navbar .navbar-nav .nav-item,
+.navbar.fixed-top .navbar-nav .nav-item {
+    flex: 0 0 auto;
+    display: list-item !important;
+    visibility: visible !important;
+}
+.main-navbar .navbar-nav .nav-link,
+.navbar.fixed-top .navbar-nav .nav-link {
+    white-space: nowrap;
+    display: block !important;
+    visibility: visible !important;
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .main-navbar .navbar-nav, .navbar.fixed-top .navbar-nav { gap: 2px; }
+    .main-navbar .navbar-nav .nav-link, .navbar.fixed-top .navbar-nav .nav-link { font-size: 12px; padding-left: 8px !important; padding-right: 8px !important; }
+    .main-navbar .navbar-brand img, .navbar.fixed-top .navbar-brand img { width: 42px; height: 42px; }
+    .main-navbar .brand-name, .navbar.fixed-top .navbar-brand span { font-size: 18px; }
+}
+@media (max-width: 991.98px) {
+    .main-navbar .navbar-nav, .navbar.fixed-top .navbar-nav { align-items: stretch !important; gap: 0; }
+    .main-navbar .navbar-nav .nav-item, .navbar.fixed-top .navbar-nav .nav-item { width: 100%; }
+    .main-navbar .navbar-nav .nav-link, .navbar.fixed-top .navbar-nav .nav-link { padding: 10px 12px !important; }
+}
+</style>
 </head>
 
 <body>
