@@ -1461,6 +1461,112 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
 }
 </style>
 
+
+    <style>
+        .developer-credit-wrap {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 34px 16px 28px;
+            box-sizing: border-box;
+        }
+        .developer-credit-card {
+            width: min(100%, 760px);
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 24px;
+            color: #f8f4ec;
+            background: linear-gradient(135deg, #101820, #1b2935);
+            border: 1px solid rgba(214, 173, 101, .55);
+            border-radius: 18px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, .22);
+            text-align: left;
+        }
+        .developer-credit-photo {
+            width: 112px;
+            height: 112px;
+            flex: 0 0 112px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: 3px solid #d6ad65;
+            box-shadow: 0 0 0 5px rgba(214, 173, 101, .12);
+        }
+        .developer-credit-info { min-width: 0; }
+        .developer-credit-label {
+            color: #d6ad65;
+            font-size: .68rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+        .developer-credit-info h3 {
+            margin: 5px 0 2px;
+            color: #fff;
+            font-size: 1.45rem;
+            font-weight: 700;
+        }
+        .developer-credit-role {
+            margin: 0 0 8px;
+            color: #e3c58f;
+            font-size: .92rem;
+            font-weight: 600;
+        }
+        .developer-credit-description {
+            margin: 0 0 12px;
+            color: #d5dce2;
+            font-size: .88rem;
+            line-height: 1.6;
+        }
+        .developer-credit-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-bottom: 13px;
+        }
+        .developer-credit-skills span {
+            padding: 5px 10px;
+            color: #f4dfb0;
+            background: rgba(214, 173, 101, .12);
+            border: 1px solid rgba(214, 173, 101, .35);
+            border-radius: 20px;
+            font-size: .74rem;
+            font-weight: 600;
+        }
+        .developer-credit-instagram {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #101820 !important;
+            background: #d6ad65;
+            padding: 8px 14px;
+            border-radius: 22px;
+            text-decoration: none !important;
+            font-size: .82rem;
+            font-weight: 700;
+            transition: transform .2s ease, background .2s ease;
+        }
+        .developer-credit-instagram:hover {
+            color: #101820 !important;
+            background: #f4dfb0;
+            transform: translateY(-2px);
+        }
+        @media (max-width: 575px) {
+            .developer-credit-card {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+                padding: 22px 17px;
+            }
+            .developer-credit-photo {
+                width: 100px;
+                height: 100px;
+                flex-basis: 100px;
+            }
+            .developer-credit-skills { justify-content: center; }
+        }
+    </style>
+
 </head>
 
 
@@ -2650,7 +2756,26 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
             All Rights Reserved.
         </p>
 
-    </footer>
+    
+    <div class="developer-credit-wrap">
+        <div class="developer-credit-card">
+            <img src="john%202.jpeg" alt="John Bosco - Website Developer" class="developer-credit-photo">
+            <div class="developer-credit-info">
+                <span class="developer-credit-label">WEBSITE DEVELOPER</span>
+                <h3>John Bosco</h3>
+                <p class="developer-credit-role">Front-End Web Developer</p>
+                <p class="developer-credit-description">Creating responsive, modern and user-friendly websites with clean design and interactive experiences.</p>
+                <div class="developer-credit-skills">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+                </div>
+                <a class="developer-credit-instagram" href="https://www.instagram.com/d_john_bosco/" target="_blank" rel="noopener noreferrer" aria-label="Visit John Bosco on Instagram">
+                    <i class="bi bi-instagram"></i> Follow on Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+</footer>
 
 
 
