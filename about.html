@@ -1188,7 +1188,177 @@
                 transition-duration: 0.01ms !important;
             }
         }
-    </style>
+     
+        /* =====================================
+           RESPONSIVE LAYOUT - DESKTOP, TABLET & MOBILE
+           Shared safety rules across all SIFEA pages
+        ===================================== */
+        html, body {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        img, video, iframe, svg {
+            max-width: 100%;
+        }
+
+        .container, .container-fluid {
+            width: 100%;
+        }
+
+        .card-container,
+        .history-info-grid {
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+        }
+
+        .history-table-wrapper,
+        .table-wrapper {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .history-table,
+        .award-table {
+            min-width: 620px;
+        }
+
+        @media (max-width: 991.98px) {
+            .container {
+                max-width: 100%;
+            }
+
+            .main-navbar .navbar-collapse {
+                max-height: calc(100vh - 76px);
+                overflow-y: auto;
+            }
+
+            .hero, .page-hero {
+                min-height: 60vh;
+                padding: 56px 20px;
+            }
+
+            .hero-content {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .card-container {
+                gap: 22px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            section {
+                scroll-margin-top: 76px;
+            }
+
+            .hero, .page-hero {
+                min-height: auto;
+                padding: 58px 16px;
+            }
+
+            .hero h1, .page-hero h1 {
+                font-size: clamp(1.8rem, 7vw, 2.8rem);
+                line-height: 1.2;
+                overflow-wrap: anywhere;
+            }
+
+            .hero p, .page-hero p {
+                font-size: 0.95rem;
+            }
+
+            .card-container,
+            .history-info-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .advanced-card,
+            .winner-card,
+            .history-card,
+            .intro-card,
+            .national-card,
+            .state-card {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .row {
+                --bs-gutter-x: 1.25rem;
+            }
+
+            .table-wrapper,
+            .history-table-wrapper {
+                border-radius: 12px;
+            }
+
+            .section-padding {
+                padding-top: 48px;
+                padding-bottom: 48px;
+            }
+
+            .navbar-brand {
+                min-width: 0;
+                max-width: calc(100% - 65px);
+            }
+
+            .brand-name {
+                font-size: clamp(14px, 3.6vw, 19px);
+                letter-spacing: 1px;
+                overflow-wrap: anywhere;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+
+            .container,
+            .container-fluid {
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            .hero, .page-hero {
+                padding: 46px 14px;
+            }
+
+            .hero h1, .page-hero h1 {
+                font-size: clamp(1.6rem, 8vw, 2.2rem);
+            }
+
+            .hero-logo {
+                max-width: min(78vw, 260px);
+                height: auto;
+            }
+
+            .advanced-card-body,
+            .winner-content {
+                padding: 18px;
+            }
+
+            .btn, button {
+                max-width: 100%;
+                white-space: normal;
+            }
+
+            .navbar-brand img {
+                width: 42px;
+                height: 42px;
+            }
+        }
+
+        @media (hover: none) and (pointer: coarse) {
+            .advanced-card:hover,
+            .winner-card:hover,
+            .history-card:hover {
+                transform: none;
+            }
+        }
+
+</style>
 
 </head>
 
