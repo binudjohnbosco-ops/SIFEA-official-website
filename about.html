@@ -24,23 +24,2576 @@
         rel="stylesheet">
 
     <style>
-        /* SIFEA signature cursor — polished silver shears with subtle feather wings */
+        /* Small silver winged-scissors cursor */
         :root {
-            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.42%22%20stop-color%3D%22%23c5ccd1%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2365717a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7fafc%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22sh%22%20x%3D%22-40%25%22%20y%3D%22-40%25%22%20width%3D%22180%25%22%20height%3D%22180%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221.1%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2317212a%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M17%2020%207%207M17%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%20opacity%3D%22.3%22%20filter%3D%22url(%23sh)%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%2020%207%207M18%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%227%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2233%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23dce2e6%22%20stroke%3D%22%2353616a%22%2F%3E%3Cpath%20d%3D%22M19%2017%20C15%2010%209%208%203%2010%20C7%2014%2012%2017%2018%2019%20M20%2017%20C24%2010%2030%208%2037%2010%20C33%2014%2027%2017%2021%2019%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M4%2010%209%2012%207%208M36%2010%2031%2012%2033%208%22%20stroke-width%3D%221.1%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%221%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E") 18 20, auto;
-            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.42%22%20stop-color%3D%22%23c5ccd1%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2365717a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7fafc%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22sh%22%20x%3D%22-40%25%22%20y%3D%22-40%25%22%20width%3D%22180%25%22%20height%3D%22180%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221.1%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2317212a%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M17%2020%207%207M17%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%20opacity%3D%22.3%22%20filter%3D%22url(%23sh)%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.1%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%2020%207%207M18%2020%207%2033M18%2020%2033%206M18%2020%2033%2034%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%227%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2233%22%20r%3D%223.3%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23dce2e6%22%20stroke%3D%22%2353616a%22%2F%3E%3Cpath%20d%3D%22M19%2017%20C15%2010%209%208%203%2010%20C7%2014%2012%2017%2018%2019%20M20%2017%20C24%2010%2030%208%2037%2010%20C33%2014%2027%2017%2021%2019%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M4%2010%209%2012%207%208M36%2010%2031%2012%2033%208%22%20stroke-width%3D%221.1%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2220%22%20r%3D%221%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E") 18 20, pointer;
+            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22m%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5f7f8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23m)%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3C!--%20compact%2C%20recognizable%20crossed%20scissor%20blades%20--%3E%0A%3Cpath%20d%3D%22M8%207%20L15.5%2016%20L26%205%20M8%2025%20L15.5%2016%20L26%2027%22%2F%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%226%22%20r%3D%223.1%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2226%22%20r%3D%223.1%22%2F%3E%0A%3Ccircle%20cx%3D%2215.5%22%20cy%3D%2216%22%20r%3D%221.6%22%20fill%3D%22%23dfe4e7%22%2F%3E%0A%3C!--%20small%20feathered%20wings%20extending%20from%20the%20pivot%20--%3E%0A%3Cpath%20d%3D%22M15%2014%20C12%2010%208%209%203%2010%20C6%2013%2010%2015%2015%2016%20M15%2013%20C11%207%208%205%205%205%20C7%209%2010%2012%2015%2015%22%2F%3E%0A%3Cpath%20d%3D%22M16%2014%20C19%2010%2023%209%2029%2010%20C26%2013%2021%2015%2016%2016%20M16%2013%20C20%207%2024%205%2027%205%20C25%209%2021%2012%2016%2015%22%2F%3E%0A%3Cpath%20d%3D%22M5%2010l4%202m-2-6%204%204m16%200-4%202m2-6-4%204%22%20stroke%3D%22%2369737a%22%20stroke-width%3D%22.55%22%2F%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E") 7 6, auto;
+            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22m%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.7%22%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f5f7f8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23m)%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3C!--%20compact%2C%20recognizable%20crossed%20scissor%20blades%20--%3E%0A%3Cpath%20d%3D%22M8%207%20L15.5%2016%20L26%205%20M8%2025%20L15.5%2016%20L26%2027%22%2F%3E%0A%3Ccircle%20cx%3D%227%22%20cy%3D%226%22%20r%3D%223.1%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2226%22%20r%3D%223.1%22%2F%3E%0A%3Ccircle%20cx%3D%2215.5%22%20cy%3D%2216%22%20r%3D%221.6%22%20fill%3D%22%23dfe4e7%22%2F%3E%0A%3C!--%20small%20feathered%20wings%20extending%20from%20the%20pivot%20--%3E%0A%3Cpath%20d%3D%22M15%2014%20C12%2010%208%209%203%2010%20C6%2013%2010%2015%2015%2016%20M15%2013%20C11%207%208%205%205%205%20C7%209%2010%2012%2015%2015%22%2F%3E%0A%3Cpath%20d%3D%22M16%2014%20C19%2010%2023%209%2029%2010%20C26%2013%2021%2015%2016%2016%20M16%2013%20C20%207%2024%205%2027%205%20C25%209%2021%2012%2016%2015%22%2F%3E%0A%3Cpath%20d%3D%22M5%2010l4%202m-2-6%204%204m16%200-4%202m2-6-4%204%22%20stroke%3D%22%2369737a%22%20stroke-width%3D%22.55%22%2F%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E") 7 6, pointer;
         }
-        html, body, body * { cursor: var(--sifea-scissors-cursor); }
-        a, button, [role="button"], input[type="button"], input[type="submit"],
-        input[type="reset"], .btn, summary, label[for], [onclick] {
+        html, body { cursor: var(--sifea-scissors-cursor); }
+        a, button, [role="button"], input[type="button"], input[type="submit"], .btn, summary, label[for] {
             cursor: var(--sifea-scissors-pointer) !important;
         }
-        input:not([type="button"]):not([type="submit"]):not([type="reset"]),
-        textarea, select, [contenteditable="true"] { cursor: text !important; }
+        input, textarea, select, [contenteditable="true"] { cursor: text !important; }
         @media (hover: none), (pointer: coarse) {
-            html, body, body *, a, button, [role="button"], .btn, [onclick] { cursor: auto !important; }
+            html, body, a, button, [role="button"], .btn { cursor: auto !important; }
         }
 
-        
+        :root {
+            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2296%22%20viewBox%3D%220%200%2096%2096%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22steel%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.22%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23f8fafb%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2369737b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e7ecef%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22dark%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23171c20%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23929ba1%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3Cg%20stroke%3D%22%2315191c%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%3E%0A%20%3C!--%20upright%20scissor%20blades%20--%3E%0A%20%3Cpath%20d%3D%22M45%2048%20L40%207%20Q39%203%2042%203%20Q45%203%2046%207%20L51%2048Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M51%2048%20L55%207%20Q56%203%2059%204%20Q62%205%2060%209%20L55%2050Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20left%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M45%2039%20C34%2036%2019%2025%2010%2018%20C6%2015%203%2017%205%2021%20C13%2034%2027%2043%2043%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M44%2046%20C31%2043%2019%2037%2010%2032%20C6%2030%204%2033%207%2037%20C16%2047%2029%2052%2043%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M43%2053%20C31%2051%2022%2048%2014%2044%20C10%2042%208%2046%2012%2049%20C21%2057%2032%2059%2044%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20right%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M52%2039%20C63%2036%2078%2025%2087%2018%20C91%2015%2094%2017%2092%2021%20C84%2034%2070%2043%2054%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M53%2046%20C66%2043%2078%2037%2087%2032%20C91%2030%2093%2033%2090%2037%20C81%2047%2068%2052%2054%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M54%2053%20C66%2051%2075%2048%2083%2044%20C87%2042%2089%2046%2085%2049%20C76%2057%2065%2059%2053%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20feather%20engraved%20lines%20--%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%234a5359%22%20stroke-width%3D%221%22%3E%0A%20%20%3Cpath%20d%3D%22M9%2020%20Q23%2032%2040%2040%20M8%2034%20Q23%2044%2040%2049%20M14%2047%20Q27%2054%2041%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2020%20Q74%2032%2057%2040%20M89%2034%20Q74%2044%2057%2049%20M83%2047%20Q70%2054%2056%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M16%2024l4%205m-7%206%205%205m-1%208%205%203M80%2024l-4%205m7%206-5%205m1%208-5%203%22%2F%3E%0A%20%3C%2Fg%3E%0A%20%3C!--%20pivot%20and%20ornate%20hinge%20--%3E%0A%20%3Cpath%20d%3D%22M44%2043%20C37%2042%2034%2047%2034%2053%20C34%2060%2040%2064%2048%2065%20C56%2064%2062%2060%2062%2053%20C62%2047%2059%2042%2052%2043Z%22%20fill%3D%22url(%23dark)%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%228%22%20fill%3D%22url(%23steel)%22%20stroke%3D%22%23252b30%22%20stroke-width%3D%222%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%223%22%20fill%3D%22%2330383e%22%2F%3E%0A%20%3C!--%20handles%20and%20shanks%20--%3E%0A%20%3Cpath%20d%3D%22M44%2060%20L31%2077%20L26%2082%20M52%2060%20L65%2077%20L70%2082%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E") 48 48, crosshair;
+            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2296%22%20viewBox%3D%220%200%2096%2096%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22steel%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.22%22%20stop-color%3D%22%23aeb7bd%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23f8fafb%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%2369737b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e7ecef%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22dark%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2359636a%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23171c20%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23929ba1%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3Cg%20stroke%3D%22%2315191c%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22%3E%0A%20%3C!--%20upright%20scissor%20blades%20--%3E%0A%20%3Cpath%20d%3D%22M45%2048%20L40%207%20Q39%203%2042%203%20Q45%203%2046%207%20L51%2048Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M51%2048%20L55%207%20Q56%203%2059%204%20Q62%205%2060%209%20L55%2050Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20left%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M45%2039%20C34%2036%2019%2025%2010%2018%20C6%2015%203%2017%205%2021%20C13%2034%2027%2043%2043%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M44%2046%20C31%2043%2019%2037%2010%2032%20C6%2030%204%2033%207%2037%20C16%2047%2029%2052%2043%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M43%2053%20C31%2051%2022%2048%2014%2044%20C10%2042%208%2046%2012%2049%20C21%2057%2032%2059%2044%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20right%20feathered%20wing%20--%3E%0A%20%3Cpath%20d%3D%22M52%2039%20C63%2036%2078%2025%2087%2018%20C91%2015%2094%2017%2092%2021%20C84%2034%2070%2043%2054%2047Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M53%2046%20C66%2043%2078%2037%2087%2032%20C91%2030%2093%2033%2090%2037%20C81%2047%2068%2052%2054%2053Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3Cpath%20d%3D%22M54%2053%20C66%2051%2075%2048%2083%2044%20C87%2042%2089%2046%2085%2049%20C76%2057%2065%2059%2053%2059Z%22%20fill%3D%22url(%23steel)%22%2F%3E%0A%20%3C!--%20feather%20engraved%20lines%20--%3E%0A%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%234a5359%22%20stroke-width%3D%221%22%3E%0A%20%20%3Cpath%20d%3D%22M9%2020%20Q23%2032%2040%2040%20M8%2034%20Q23%2044%2040%2049%20M14%2047%20Q27%2054%2041%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2020%20Q74%2032%2057%2040%20M89%2034%20Q74%2044%2057%2049%20M83%2047%20Q70%2054%2056%2055%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M16%2024l4%205m-7%206%205%205m-1%208%205%203M80%2024l-4%205m7%206-5%205m1%208-5%203%22%2F%3E%0A%20%3C%2Fg%3E%0A%20%3C!--%20pivot%20and%20ornate%20hinge%20--%3E%0A%20%3Cpath%20d%3D%22M44%2043%20C37%2042%2034%2047%2034%2053%20C34%2060%2040%2064%2048%2065%20C56%2064%2062%2060%2062%2053%20C62%2047%2059%2042%2052%2043Z%22%20fill%3D%22url(%23dark)%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%228%22%20fill%3D%22url(%23steel)%22%20stroke%3D%22%23252b30%22%20stroke-width%3D%222%22%2F%3E%0A%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2253%22%20r%3D%223%22%20fill%3D%22%2330383e%22%2F%3E%0A%20%3C!--%20handles%20and%20shanks%20--%3E%0A%20%3Cpath%20d%3D%22M44%2060%20L31%2077%20L26%2082%20M52%2060%20L65%2077%20L70%2082%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%2212%22%20ry%3D%2215%22%20fill%3D%22none%22%20stroke%3D%22url(%23steel)%22%20stroke-width%3D%226%22%2F%3E%0A%20%3Cellipse%20cx%3D%2220%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%20%3Cellipse%20cx%3D%2276%22%20cy%3D%2279%22%20rx%3D%227%22%20ry%3D%2210%22%20fill%3D%22%2311171b%22%20stroke%3D%22%2330383e%22%20stroke-width%3D%221%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E") 48 48, pointer;
+        }
+        html, body { cursor: var(--sifea-scissors-cursor); }
+        a, button, [role="button"], input[type="button"], input[type="submit"], .btn, summary, label[for] {
+            cursor: var(--sifea-scissors-pointer) !important;
+        }
+        input, textarea, select, [contenteditable="true"] { cursor: text !important; }
+        @media (hover: none), (pointer: coarse) {
+            html, body, a, button, [role="button"], .btn { cursor: auto !important; }
+        }
+
+        :root {
+            --sifea-scissors-cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23c9ced2%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23747d84%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7f7f7%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M30%2031%2027%205q-.5-3%202-3t3%203l2%2027%22%2F%3E%3Cpath%20d%3D%22M34%2031%2037%205q.5-3%203-2t1%204l-4%2027%22%2F%3E%3Cpath%20d%3D%22M31%2027C23%2024%2014%2016%207%2013c-3-1-5%201-3%204%205%208%2015%2014%2026%2016%22%2F%3E%3Cpath%20d%3D%22M33%2027c8-3%2017-11%2024-14%203-1%205%201%203%204-5%208-15%2014-26%2016%22%2F%3E%3Cpath%20d%3D%22M27%2031C18%2028%2011%2024%206%2022c-3-1-4%201-2%204%205%207%2013%2011%2024%2013%22%2F%3E%3Cpath%20d%3D%22M37%2031c9-3%2016-7%2021-9%203-1%204%201%202%204-5%207-13%2011-24%2013%22%2F%3E%3Cpath%20d%3D%22M25%2036%2014%2043c-5%203-6%209-2%2012%204%203%209%201%2011-3l9-13%22%2F%3E%3Cpath%20d%3D%22m39%2036%2011%207c5%203%206%209%202%2012-4%203-9%201-11-3l-9-13%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2234%22%20r%3D%223.2%22%20fill%3D%22%23e5e8ea%22%2F%3E%3Cpath%20d%3D%22M6%2017q8%203%2015%2010M58%2017q-8%203-15%2010M8%2025q8%203%2014%208M56%2025q-8%203-14%208%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 32 32, auto;
+            --sifea-scissors-pointer: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23ffffff%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23c9ced2%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23747d84%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f7f7f7%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22url(%23s)%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M30%2031%2027%205q-.5-3%202-3t3%203l2%2027%22%2F%3E%3Cpath%20d%3D%22M34%2031%2037%205q.5-3%203-2t1%204l-4%2027%22%2F%3E%3Cpath%20d%3D%22M31%2027C23%2024%2014%2016%207%2013c-3-1-5%201-3%204%205%208%2015%2014%2026%2016%22%2F%3E%3Cpath%20d%3D%22M33%2027c8-3%2017-11%2024-14%203-1%205%201%203%204-5%208-15%2014-26%2016%22%2F%3E%3Cpath%20d%3D%22M27%2031C18%2028%2011%2024%206%2022c-3-1-4%201-2%204%205%207%2013%2011%2024%2013%22%2F%3E%3Cpath%20d%3D%22M37%2031c9-3%2016-7%2021-9%203-1%204%201%202%204-5%207-13%2011-24%2013%22%2F%3E%3Cpath%20d%3D%22M25%2036%2014%2043c-5%203-6%209-2%2012%204%203%209%201%2011-3l9-13%22%2F%3E%3Cpath%20d%3D%22m39%2036%2011%207c5%203%206%209%202%2012-4%203-9%201-11-3l-9-13%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2248%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2234%22%20r%3D%223.2%22%20fill%3D%22%23e5e8ea%22%2F%3E%3Cpath%20d%3D%22M6%2017q8%203%2015%2010M58%2017q-8%203-15%2010M8%2025q8%203%2014%208M56%2025q-8%203-14%208%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 32 32, pointer;
+        }
+        html, body { cursor: var(--sifea-scissors-cursor); }
+        a, button, [role="button"], input[type="button"], input[type="submit"], .btn, summary, label[for] {
+            cursor: var(--sifea-scissors-pointer) !important;
+        }
+        input, textarea, select, [contenteditable="true"] { cursor: text !important; }
+        @media (hover: none), (pointer: coarse) {
+            html, body, a, button, [role="button"], .btn { cursor: auto !important; }
+        }
+
+        :root {
+            --navy: #101b2d;
+            --dark-navy: #091321;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --white: #ffffff;
+            --text: #263448;
+            --muted: #aaa;
+            --border-gold: rgba(214, 173, 101, 0.3);
+        }
+
+
+        /* =====================================
+           GENERAL
+        ===================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark-navy);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img,
+        video {
+            max-width: 100%;
+        }
+
+
+        /* =====================================
+           NAVBAR
+        ===================================== */
+
+        .main-navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            padding: 13px 0;
+
+            background: rgba(9, 19, 33, 0.97);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+
+            border-bottom: 1px solid var(--border-gold);
+
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+
+            transition: all 0.4s ease;
+        }
+
+        .main-navbar.scrolled {
+            padding: 7px 0;
+            background: rgba(9, 19, 33, 0.99);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .navbar-brand img {
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+            border-radius: 50%;
+
+            filter: drop-shadow(0 0 5px rgba(214, 173, 101, 0.4));
+
+            transition: 0.4s ease;
+        }
+
+        .navbar-brand:hover img {
+            transform: rotate(10deg) scale(1.1);
+            filter: drop-shadow(0 0 12px var(--gold));
+        }
+
+        .brand-name {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 2px;
+            transition: 0.3s ease;
+        }
+
+        .navbar-brand:hover .brand-name {
+            color: var(--light-gold);
+        }
+
+        .navbar-nav {
+            gap: 12px;
+            align-items: center;
+        }
+
+        .navbar-nav .nav-link {
+            position: relative;
+
+            padding: 12px 15px !important;
+
+            color: rgba(255, 255, 255, 0.85) !important;
+
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+
+            transition: 0.3s ease;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+
+            left: 50%;
+            bottom: 4px;
+
+            width: 0;
+            height: 2px;
+
+            background: var(--gold);
+
+            transform: translateX(-50%);
+            transition: width 0.35s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 65%;
+        }
+
+        .nav-contact {
+            display: inline-block;
+
+            padding: 10px 22px !important;
+
+            color: var(--dark-navy) !important;
+            background: linear-gradient(135deg, var(--gold), var(--light-gold));
+
+            border-radius: 30px;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            box-shadow: 0 4px 15px rgba(214, 173, 101, 0.2);
+
+            transition: 0.3s ease;
+        }
+
+        .nav-contact:hover {
+            color: var(--dark-navy) !important;
+            background: var(--white);
+
+            transform: translateY(-3px);
+
+            box-shadow: 0 7px 22px rgba(214, 173, 101, 0.4);
+        }
+
+        .navbar-toggler {
+            padding: 8px 11px;
+            border: 1px solid rgba(214, 173, 101, 0.5);
+            box-shadow: none !important;
+        }
+
+        .navbar-toggler-icon {
+            filter: brightness(0) saturate(100%) invert(78%) sepia(27%) saturate(610%) hue-rotate(353deg);
+        }
+
+
+        /* =====================================
+           ABOUT PAGE BACKGROUND
+        ===================================== */
+
+        .sifea-history {
+            position: relative;
+            isolation: isolate;
+
+            padding: 85px 20px;
+
+            color: var(--white);
+
+            background: linear-gradient(180deg, var(--dark-navy), var(--navy));
+
+            overflow: hidden;
+        }
+
+        .sifea-history::before,
+        .sifea-history::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+
+            width: 350px;
+            height: 350px;
+
+            border-radius: 50%;
+            filter: blur(100px);
+
+            pointer-events: none;
+        }
+
+        .sifea-history::before {
+            top: -130px;
+            right: -100px;
+            background: rgba(214, 173, 101, 0.09);
+        }
+
+        .sifea-history::after {
+            bottom: -120px;
+            left: -100px;
+            background: rgba(214, 173, 101, 0.07);
+        }
+
+        .history-container {
+            position: relative;
+            z-index: 1;
+
+            width: 100%;
+            max-width: 1200px;
+
+            margin: auto;
+        }
+
+
+        /* =====================================
+           PAGE HEADING
+        ===================================== */
+
+        .history-heading {
+            display: table;
+            position: relative;
+
+            margin: 15px auto 25px;
+            padding: 12px 25px 20px;
+
+            text-align: center;
+
+            font-family: 'Cinzel', serif;
+            font-size: clamp(27px, 4vw, 42px);
+            font-weight: 900;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+
+            background: linear-gradient(110deg,
+                    #9c702c,
+                    var(--light-gold),
+                    var(--gold),
+                    #fff4d6,
+                    #9c702c);
+
+            background-size: 250% auto;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5));
+
+            animation:
+                goldShine 4s linear infinite,
+                headingReveal 1.2s ease;
+        }
+
+        .history-heading::after {
+            content: "";
+            position: absolute;
+
+            bottom: 0;
+            left: 50%;
+
+            width: 70%;
+            height: 3px;
+
+            transform: translateX(-50%);
+
+            border-radius: 20px;
+
+            background: linear-gradient(90deg,
+                    transparent,
+                    var(--gold),
+                    #fff4d6,
+                    var(--gold),
+                    transparent);
+
+            box-shadow: 0 0 12px var(--gold);
+
+            animation: underlineGlow 2s ease-in-out infinite alternate;
+        }
+
+        .history-subtitle {
+            margin: 20px 0 55px;
+
+            text-align: center;
+
+            color: var(--muted);
+
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 3px;
+        }
+
+
+        /* =====================================
+           HISTORY CARDS
+        ===================================== */
+
+        .history-card {
+            position: relative;
+
+            padding: 30px;
+            margin-bottom: 30px;
+
+            overflow: hidden;
+            overflow-wrap: break-word;
+
+            background: linear-gradient(145deg, #17283b, #101820);
+
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+            transition: all 0.4s ease;
+        }
+
+        .history-card:hover {
+            transform: translateY(-5px);
+
+            border-color: var(--gold);
+
+            box-shadow: 0 15px 35px rgba(214, 173, 101, 0.12);
+        }
+
+        .history-card h3 {
+            position: relative;
+
+            padding-bottom: 15px;
+            margin-bottom: 22px;
+
+            color: var(--gold);
+
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 1.5;
+        }
+
+        .history-card h3::after {
+            content: "";
+            position: absolute;
+
+            bottom: 0;
+            left: 0;
+
+            width: 75px;
+            height: 2px;
+
+            background: var(--gold);
+
+            box-shadow: 0 0 8px rgba(214, 173, 101, 0.5);
+        }
+
+        .history-card p {
+            margin-bottom: 15px;
+
+            color: #d0d5dd;
+
+            font-size: 14px;
+            line-height: 1.9;
+
+            text-align: justify;
+        }
+
+        .history-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .history-card strong {
+            color: var(--light-gold);
+            font-weight: 700;
+        }
+
+
+        /* =====================================
+           INFORMATION GRID
+        ===================================== */
+
+        .history-info-grid {
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .history-info-box {
+            min-width: 0;
+
+            padding: 23px;
+
+            background: rgba(255, 255, 255, 0.04);
+
+            border: 1px solid var(--border-gold);
+            border-left: 3px solid var(--gold);
+
+            border-radius: 12px;
+
+            transition: all 0.3s ease;
+        }
+
+        .history-info-box:hover {
+            background: rgba(214, 173, 101, 0.08);
+
+            border-color: var(--gold);
+
+            transform: translateY(-4px);
+
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+        }
+
+        .history-info-box h4 {
+            margin-bottom: 12px;
+
+            color: var(--gold);
+
+            font-family: 'Cinzel', serif;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.6;
+        }
+
+        .history-info-box p {
+            margin: 0;
+
+            color: #ccc;
+
+            font-size: 13px;
+            line-height: 1.8;
+
+            text-align: left;
+            overflow-wrap: anywhere;
+        }
+
+        .history-info-box a {
+            color: var(--gold);
+            overflow-wrap: anywhere;
+            transition: 0.3s ease;
+        }
+
+        .history-info-box a:hover {
+            color: var(--white);
+            text-decoration: underline;
+        }
+
+
+        /* =====================================
+           HISTORY TIMELINE
+        ===================================== */
+
+        .history-timeline {
+            position: relative;
+
+            margin: 30px 0 20px;
+            padding-left: 38px;
+        }
+
+        .history-timeline::before {
+            content: "";
+            position: absolute;
+
+            top: 5px;
+            bottom: 5px;
+            left: 9px;
+
+            width: 3px;
+
+            border-radius: 10px;
+
+            background: linear-gradient(to bottom,
+                    #fff0c5,
+                    var(--gold),
+                    #8c642c,
+                    var(--gold));
+        }
+
+        .timeline-item {
+            position: relative;
+
+            padding: 20px 23px;
+            margin-bottom: 22px;
+
+            background: rgba(255, 255, 255, 0.045);
+
+            border: 1px solid rgba(214, 173, 101, 0.25);
+            border-radius: 13px;
+
+            transition: all 0.35s ease;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+
+            top: 25px;
+            left: -36px;
+
+            width: 15px;
+            height: 15px;
+
+            background: var(--gold);
+
+            border: 3px solid var(--navy);
+            border-radius: 50%;
+
+            box-shadow: 0 0 12px var(--gold);
+        }
+
+        .timeline-item:hover {
+            transform: translateX(7px);
+
+            border-color: var(--gold);
+
+            background: rgba(214, 173, 101, 0.08);
+        }
+
+        .timeline-item h4 {
+            display: inline-block;
+
+            padding: 7px 17px;
+            margin-bottom: 12px;
+
+            color: var(--dark-navy);
+
+            background: linear-gradient(135deg, var(--gold), var(--light-gold));
+
+            border-radius: 30px;
+
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .timeline-item p {
+            margin: 0;
+
+            color: #ccc;
+
+            font-size: 13px;
+            line-height: 1.85;
+        }
+
+
+        /* =====================================
+           QUOTE / HIGHLIGHT
+        ===================================== */
+
+        .history-quote {
+            padding: 25px;
+            margin: 25px 0 10px;
+
+            color: #e8dfcf;
+
+            background: rgba(214, 173, 101, 0.07);
+
+            border-left: 4px solid var(--gold);
+            border-radius: 0 12px 12px 0;
+
+            font-size: 14px;
+            font-style: italic;
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           DIVIDER
+        ===================================== */
+
+        .history-divider {
+            width: 100%;
+            height: 1px;
+
+            margin: 30px 0;
+
+            background: linear-gradient(to right,
+                    transparent,
+                    var(--gold),
+                    transparent);
+        }
+
+
+        /* =====================================
+           HISTORY TABLE
+        ===================================== */
+
+        .history-table-wrapper {
+            width: 100%;
+
+            margin: 25px 0;
+
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+
+            border: 1px solid var(--border-gold);
+            border-radius: 12px;
+        }
+
+        .history-table {
+            width: 100%;
+            min-width: 450px;
+
+            margin: 0;
+
+            border-collapse: collapse;
+
+            color: #ddd;
+            background: rgba(255, 255, 255, 0.025);
+        }
+
+        .history-table th {
+            padding: 15px;
+
+            color: var(--dark-navy);
+
+            background: linear-gradient(135deg, #c49a50, var(--light-gold));
+
+            text-align: left;
+
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .history-table td {
+            padding: 15px;
+
+            color: #ddd;
+
+            border-bottom: 1px solid rgba(214, 173, 101, 0.2);
+
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .history-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .history-table tbody tr:hover td {
+            background: rgba(214, 173, 101, 0.07);
+        }
+
+
+        /* =====================================
+           NOTES
+        ===================================== */
+
+        .history-note {
+            padding: 15px 18px;
+            margin-top: 20px;
+
+            color: #aaa !important;
+
+            background: rgba(255, 255, 255, 0.035);
+
+            border-left: 3px solid var(--gold);
+            border-radius: 7px;
+
+            font-size: 12px !important;
+            font-style: italic;
+            line-height: 1.8 !important;
+
+            text-align: left !important;
+        }
+
+
+        /* =====================================
+           SOURCE LIST
+        ===================================== */
+
+        .history-source-list {
+            padding-left: 25px;
+            margin: 20px 0 0;
+        }
+
+        .history-source-list li {
+            padding: 9px 5px;
+            margin-bottom: 5px;
+
+            color: #ccc;
+
+            border-bottom: 1px solid rgba(214, 173, 101, 0.12);
+
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .history-source-list li::marker {
+            color: var(--gold);
+            font-weight: 800;
+        }
+
+        .history-source-list a {
+            color: var(--gold);
+            transition: 0.3s ease;
+        }
+
+        .history-source-list a:hover {
+            color: var(--white);
+            text-decoration: underline;
+            text-shadow: 0 0 8px var(--gold);
+        }
+
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .main-footer {
+            padding: 25px 15px;
+
+            text-align: center;
+
+            background: #060e19;
+
+            border-top: 1px solid rgba(214, 173, 101, 0.25);
+        }
+
+        .main-footer p {
+            margin: 0;
+
+            color: #aaa;
+
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .main-footer span {
+            color: var(--gold);
+
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+        }
+
+
+        /* =====================================
+           ANIMATIONS
+        ===================================== */
+
+        @keyframes goldShine {
+            0% {
+                background-position: 200% center;
+            }
+
+            100% {
+                background-position: -200% center;
+            }
+        }
+
+        @keyframes headingReveal {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+                letter-spacing: 12px;
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+                letter-spacing: 5px;
+            }
+        }
+
+        @keyframes underlineGlow {
+            from {
+                width: 35%;
+                opacity: 0.6;
+                box-shadow: 0 0 5px var(--gold);
+            }
+
+            to {
+                width: 75%;
+                opacity: 1;
+                box-shadow: 0 0 15px var(--gold), 0 0 25px rgba(214, 173, 101, 0.8);
+            }
+        }
+
+
+        /* =====================================
+           RESPONSIVE NAVBAR
+        ===================================== */
+
+        @media (max-width: 991px) {
+
+            .navbar-collapse {
+                padding: 15px;
+                margin-top: 15px;
+
+                background: var(--dark-navy);
+
+                border: 1px solid var(--border-gold);
+                border-radius: 12px;
+
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+            }
+
+            .navbar-nav {
+                align-items: stretch;
+                gap: 5px;
+            }
+
+            .navbar-nav .nav-link {
+                padding: 12px 15px !important;
+            }
+
+            .navbar-nav .nav-link::after {
+                display: none;
+            }
+
+            .navbar-nav .nav-link:hover,
+            .navbar-nav .nav-link.active {
+                background: rgba(214, 173, 101, 0.1);
+                border-radius: 7px;
+            }
+
+            .nav-contact {
+                display: block;
+                margin-top: 10px;
+                text-align: center;
+            }
+        }
+
+
+        /* =====================================
+           TABLET RESPONSIVENESS
+        ===================================== */
+
+        @media (max-width: 768px) {
+
+            .sifea-history {
+                padding: 60px 16px;
+            }
+
+            .history-heading {
+                font-size: 28px;
+                letter-spacing: 3px;
+                padding: 12px 15px 18px;
+            }
+
+            .history-subtitle {
+                margin-bottom: 40px;
+                font-size: 10px;
+                letter-spacing: 2px;
+                line-height: 1.8;
+            }
+
+            .history-card {
+                padding: 23px;
+            }
+
+            .history-card h3 {
+                font-size: 19px;
+            }
+
+            .history-card p {
+                font-size: 13px;
+            }
+
+            .history-info-grid {
+                grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+                gap: 14px;
+            }
+
+            .history-info-box {
+                padding: 19px;
+            }
+
+            .timeline-item {
+                padding: 18px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+            }
+        }
+
+
+        /* =====================================
+           MOBILE RESPONSIVENESS
+        ===================================== */
+
+        @media (max-width: 480px) {
+
+            .sifea-history {
+                padding: 45px 14px;
+            }
+
+            .history-heading {
+                font-size: 23px;
+                letter-spacing: 2px;
+                padding: 12px 8px 18px;
+            }
+
+            .history-subtitle {
+                font-size: 9px;
+                letter-spacing: 1.3px;
+            }
+
+            .history-card {
+                padding: 19px 17px;
+                border-radius: 13px;
+            }
+
+            .history-card h3 {
+                font-size: 17px;
+            }
+
+            .history-card p {
+                font-size: 13px;
+                text-align: left;
+            }
+
+            .history-info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .history-info-box {
+                padding: 17px;
+            }
+
+            .history-timeline {
+                padding-left: 29px;
+            }
+
+            .timeline-item::before {
+                left: -27px;
+                width: 13px;
+                height: 13px;
+            }
+
+            .timeline-item p {
+                font-size: 12px;
+            }
+
+            .history-quote {
+                padding: 18px;
+                font-size: 13px;
+            }
+
+            .brand-name {
+                font-size: 16px;
+                letter-spacing: 1px;
+            }
+
+            .navbar-brand {
+                gap: 8px;
+            }
+
+            .navbar-brand img {
+                width: 43px;
+                height: 43px;
+            }
+
+            .history-timeline {
+                padding-left: 27px;
+            }
+
+            .timeline-item:hover {
+                transform: translateX(3px);
+            }
+        }
+
+
+
+        /* =====================================
+   FEFSI LOGO PRESENTATION
+===================================== */
+
+        .fefsi-logo-wrapper {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            width: 100%;
+            padding: 32px 15px;
+            margin: 10px 0 30px;
+
+            background:
+                radial-gradient(circle at 50% 35%, rgba(214, 173, 101, 0.13), transparent 42%),
+                linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(214, 173, 101, 0.04));
+
+            border: 1px solid var(--border-gold);
+            border-radius: 18px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+            transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s ease;
+        }
+
+        .fefsi-logo-wrapper::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            width: 260px;
+            height: 260px;
+            top: 50%;
+            left: 50%;
+            border: 1px solid rgba(214, 173, 101, 0.22);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 0 16px rgba(214, 173, 101, 0.025),
+                        0 0 0 34px rgba(214, 173, 101, 0.018);
+            animation: fefsiOrbitPulse 4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .fefsi-logo-wrapper::after {
+            content: "";
+            position: absolute;
+            z-index: 2;
+            top: -35%;
+            left: -70%;
+            width: 42%;
+            height: 170%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.13), transparent);
+            transform: rotate(25deg);
+            animation: fefsiShimmer 6s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .fefsi-logo-wrapper:hover {
+            transform: translateY(-4px);
+            border-color: var(--gold);
+            box-shadow: 0 16px 40px rgba(214, 173, 101, 0.16);
+        }
+
+        .fefsi-logo {
+            position: relative;
+            z-index: 1;
+            display: block;
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            padding: 10px;
+
+            background: #ffffff;
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 7px rgba(214, 173, 101, 0.07),
+                0 0 18px rgba(214, 173, 101, 0.28),
+                0 0 38px rgba(214, 173, 101, 0.12);
+
+            animation: fefsiLogoFloat 4s ease-in-out infinite;
+            transition: box-shadow 0.4s ease, filter 0.4s ease;
+        }
+
+        .fefsi-logo-wrapper:hover .fefsi-logo {
+            filter: brightness(1.04);
+            box-shadow:
+                0 0 0 9px rgba(214, 173, 101, 0.11),
+                0 0 25px rgba(214, 173, 101, 0.48),
+                0 0 48px rgba(214, 173, 101, 0.2);
+        }
+
+        .fefsi-logo-caption {
+            position: relative;
+            z-index: 1;
+            margin-top: 20px;
+            padding: 9px 18px;
+
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-align: center;
+            line-height: 1.8;
+
+            border: 1px solid rgba(214, 173, 101, 0.28);
+            border-radius: 30px;
+            background: rgba(9, 19, 33, 0.58);
+            box-shadow: 0 0 18px rgba(214, 173, 101, 0.08);
+        }
+
+        @keyframes fefsiLogoFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        @keyframes fefsiOrbitPulse {
+            0%, 100% { opacity: 0.45; transform: translate(-50%, -50%) scale(0.94); }
+            50% { opacity: 1; transform: translate(-50%, -50%) scale(1.06); }
+        }
+
+        @keyframes fefsiShimmer {
+            0%, 65% { left: -70%; opacity: 0; }
+            72% { opacity: 1; }
+            90%, 100% { left: 130%; opacity: 0; }
+        }
+
+        @media (max-width: 480px) {
+            .fefsi-logo {
+                width: 145px;
+                height: 145px;
+            }
+
+            .fefsi-logo-wrapper {
+                padding: 24px 12px;
+            }
+
+            .fefsi-logo-wrapper::before {
+                width: 210px;
+                height: 210px;
+            }
+
+            .fefsi-logo-caption {
+                font-size: 9px;
+                letter-spacing: 1px;
+            }
+        }
+
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+     
+        /* =====================================
+           RESPONSIVE LAYOUT - DESKTOP, TABLET & MOBILE
+           Shared safety rules across all SIFEA pages
+        ===================================== */
+        html, body {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        img, video, iframe, svg {
+            max-width: 100%;
+        }
+
+        .container, .container-fluid {
+            width: 100%;
+        }
+
+        .card-container,
+        .history-info-grid {
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+        }
+
+        .history-table-wrapper,
+        .table-wrapper {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .history-table,
+        .award-table {
+            min-width: 620px;
+        }
+
+        @media (max-width: 991.98px) {
+            .container {
+                max-width: 100%;
+            }
+
+            .main-navbar .navbar-collapse {
+                max-height: calc(100vh - 76px);
+                overflow-y: auto;
+            }
+
+            .hero, .page-hero {
+                min-height: 60vh;
+                padding: 56px 20px;
+            }
+
+            .hero-content {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .card-container {
+                gap: 22px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            section {
+                scroll-margin-top: 76px;
+            }
+
+            .hero, .page-hero {
+                min-height: auto;
+                padding: 58px 16px;
+            }
+
+            .hero h1, .page-hero h1 {
+                font-size: clamp(1.8rem, 7vw, 2.8rem);
+                line-height: 1.2;
+                overflow-wrap: anywhere;
+            }
+
+            .hero p, .page-hero p {
+                font-size: 0.95rem;
+            }
+
+            .card-container,
+            .history-info-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .advanced-card,
+            .winner-card,
+            .history-card,
+            .intro-card,
+            .national-card,
+            .state-card {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .row {
+                --bs-gutter-x: 1.25rem;
+            }
+
+            .table-wrapper,
+            .history-table-wrapper {
+                border-radius: 12px;
+            }
+
+            .section-padding {
+                padding-top: 48px;
+                padding-bottom: 48px;
+            }
+
+            .navbar-brand {
+                min-width: 0;
+                max-width: calc(100% - 65px);
+            }
+
+            .brand-name {
+                font-size: clamp(14px, 3.6vw, 19px);
+                letter-spacing: 1px;
+                overflow-wrap: anywhere;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+
+            .container,
+            .container-fluid {
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            .hero, .page-hero {
+                padding: 46px 14px;
+            }
+
+            .hero h1, .page-hero h1 {
+                font-size: clamp(1.6rem, 8vw, 2.2rem);
+            }
+
+            .hero-logo {
+                max-width: min(78vw, 260px);
+                height: auto;
+            }
+
+            .advanced-card-body,
+            .winner-content {
+                padding: 18px;
+            }
+
+            .btn, button {
+                max-width: 100%;
+                white-space: normal;
+            }
+
+            .navbar-brand img {
+                width: 42px;
+                height: 42px;
+            }
+        }
+
+        @media (hover: none) and (pointer: coarse) {
+            .advanced-card:hover,
+            .winner-card:hover,
+            .history-card:hover {
+                transform: none;
+            }
+        }
+
+</style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         NAVBAR
+    ===================================== -->
+
+    <nav class="navbar navbar-expand-lg main-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+
+                <img src="./sifea logo.jpg" alt="SIFEA Logo">
+
+                <span class="brand-name">SIFEA</span>
+
+            </a>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aw.html">National Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mem.html">Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-contact" href="contact.html">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =====================================
+         ABOUT SIFEA
+    ===================================== -->
+
+    <main>
+
+        <section class="sifea-history">
+
+            <div class="history-container">
+
+
+                <!-- PAGE HEADING -->
+
+                <h1 class="history-heading">ABOUT SIFEA</h1>
+
+                <p class="history-subtitle">
+                    HISTORY • HERITAGE • PROFESSIONAL EXCELLENCE
+                </p>
+
+
+
+                <!-- =====================================
+                     01. INTRODUCTION
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>01. Introduction</h3>
+
+                    <p>
+                        The <strong>Southern Indian Film Editors Association (SIFEA)</strong>
+                        is a professional craft union based in Chennai,
+                        representing film editors, assistant editors and
+                        allied post-production professionals in South Indian cinema.
+                    </p>
+
+                    <p>
+                        SIFEA is one of the constituent unions of the
+                        <strong>Film Employees Federation of South India (FEFSI)</strong>.
+                        It works to protect the professional interests of film editors,
+                        maintain industry standards and promote the welfare
+                        of its members.
+                    </p>
+
+                    <p>
+                        The association plays an important role in the
+                        organisation of editing professionals and their
+                        participation in the South Indian film industry.
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     02. RELATIONSHIP WITH FEFSI
+                ===================================== -->
+
+
+                <article class="history-card">
+
+                    <h3>02. Relationship with FEFSI</h3>
+
+                    <!-- FEFSI LOGO -->
+                    <div class="fefsi-logo-wrapper">
+
+                        <img src="./fefsi logo.jpeg" alt="Film Employees Federation of South India (FEFSI) Logo"
+                            class="fefsi-logo">
+
+                        <span class="fefsi-logo-caption">
+                            FILM EMPLOYEES FEDERATION OF SOUTH INDIA
+                        </span>
+
+                    </div>
+
+                    <p>
+                        The <strong>Southern Indian Film Editors Association (SIFEA)</strong>
+                        is an affiliated association of the
+                        <strong>Film Employees Federation of South India (FEFSI)</strong>,
+                        the umbrella federation representing various trade unions
+                        and professional craft associations in the South Indian
+                        film industry.
+                    </p>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>FEFSI</h4>
+
+                            <p>
+                                FEFSI is the central federation that brings together
+                                different film-industry trade unions and represents
+                                their collective professional interests.
+                            </p>
+
+                        </div>
+
+                        <div class="history-info-box">
+
+                            <h4>SIFEA</h4>
+
+                            <p>
+                                SIFEA is the specialised association representing
+                                film editors and assistant editors, focusing on
+                                their professional interests and association matters.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="history-divider"></div>
+
+                    <div class="history-quote">
+
+                        <strong>Organisational Connection</strong><br>
+
+                        FEFSI functions as the umbrella federation, while SIFEA
+                        functions as one of its affiliated associations representing
+                        the film-editing profession.
+
+                    </div>
+
+                    <p>
+                        Through this affiliation, SIFEA forms part of the wider
+                        film-industry trade union structure. Both organisations
+                        have distinct responsibilities while sharing the broader
+                        objective of representing and supporting film-industry workers.
+                    </p>
+
+                </article>
+
+
+
+
+                <!-- =====================================
+                     03. IDENTITY
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>03. Identity &amp; Institutional Position</h3>
+
+                    <p>
+                        SIFEA is known by several closely related names
+                        in public records:
+                    </p>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>Southern Indian Film Editors Association</h4>
+
+                            <p>
+                                Business-directory and logo usage.
+                            </p>
+
+                        </div>
+
+                        <div class="history-info-box">
+
+                            <h4>South Indian Film Editors Association</h4>
+
+                            <p>
+                                FEFSI affiliate and press usage.
+                            </p>
+
+                        </div>
+
+                        <div class="history-info-box">
+
+                            <h4>Southern India Film Editors Association</h4>
+
+                            <p>
+                                Press-release and news-report usage.
+                            </p>
+
+                        </div>
+
+                        <div class="history-info-box">
+
+                            <h4>SIFEA</h4>
+
+                            <p>
+                                Common abbreviation used in correspondence and public records.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="history-divider"></div>
+
+                    <p>
+                        SIFEA functions as the editors' union within
+                        FEFSI, alongside other specialised craft
+                        associations representing different departments
+                        of filmmaking.
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     04. HISTORICAL BACKGROUND
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>04. Historical Background</h3>
+
+                    <p>
+                        The development of SIFEA is connected to the
+                        wider history of trade union organisation in
+                        South Indian cinema.
+                    </p>
+
+                    <div class="history-timeline">
+
+                        <div class="timeline-item">
+
+                            <h4>1946</h4>
+
+                            <p>
+                                South Indian Cinema Employees Association
+                                was registered in September 1946 under
+                                the Trade Unions Act of 1926.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>1952</h4>
+
+                            <p>
+                                South Indian Artistes Association,
+                                popularly known as Nadigar Sangam,
+                                was formed for professional actors.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>1967</h4>
+
+                            <p>
+                                Film Employees Federation of South India
+                                (FEFSI) was founded in Chennai as a
+                                federation of film-industry craft unions.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>1972</h4>
+
+                            <p>
+                                Southern India Cinematographers Association
+                                (SICA) was founded on 27 November 1972.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>1997–1998</h4>
+
+                            <p>
+                                Major FEFSI labour disputes took place
+                                over the employment of non-union workers,
+                                including the dispute associated with
+                                the film Raman Abdullah.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>2005 – Directory Record</h4>
+
+                            <p>
+                                A business-directory listing gives 2005
+                                as the establishment year for SIFEA.
+                                However, an official founding document
+                                has not been publicly verified.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>2026</h4>
+
+                            <p>
+                                SIFEA continued its professional and
+                                disciplinary activities under its
+                                Executive Committee, including the
+                                reported Jana Nayagan episode.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="history-quote">
+
+                        The precise founding date of SIFEA has not been
+                        established through publicly available founding
+                        documents or registration records.
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     05. HEADQUARTERS
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>05. Headquarters &amp; Contact Information</h3>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>Association</h4>
+
+                            <p>
+                                Southern Indian Film Editors Association
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Headquarters</h4>
+
+                            <p>
+                                JVL Arcade, 2nd Floor,
+                                18, N. Usman Road,
+                                T. Nagar, Chennai – 600017.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Telephone</h4>
+
+                            <p>
+                                <a href="tel:04428142793">
+                                    044-2814-2793
+                                </a>
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Email</h4>
+
+                            <p>
+                                <a href="mailto:Sifeaeditors359@gmail.com">
+                                    Sifeaeditors359@gmail.com
+                                </a>
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Official Website</h4>
+
+                            <p>
+                                <a href="https://www.sifea.co.in" target="_blank" rel="noopener noreferrer">
+
+                                    www.sifea.co.in
+
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="history-note">
+
+                        Contact information is reproduced from the
+                        FEFSI affiliate listing and public directory records.
+
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     06. GOVERNANCE
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>06. Governance &amp; Leadership</h3>
+
+                    <p>
+                        SIFEA is governed by an organised committee
+                        consisting of elected office-bearers and
+                        executive committee members.
+                    </p>
+
+                    <div class="history-table-wrapper">
+
+                        <table class="history-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th>Office</th>
+                                    <th>Name</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>President (2026 Press Records)</td>
+                                    <td>V. Gopikrishna</td>
+                                </tr>
+
+                                <tr>
+                                    <td>General Secretary</td>
+                                    <td>N. B. Umashankarbabu</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <div class="history-divider"></div>
+
+                    <p>
+                        The association's publicly available website
+                        also contains an earlier leadership list.
+                        Its previous president is recorded as
+                        <strong>S. Ashok Mehthaa</strong>.
+                        The 2026 press records identify
+                        <strong>V. Gopikrishna</strong> as president.
+                    </p>
+
+                    <p class="history-note">
+
+                        The exact dates of leadership transitions and
+                        previous election terms are not available
+                        in the public records examined.
+
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     07. MEMBERSHIP
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>07. Membership &amp; Professional Standards</h3>
+
+                    <p>
+                        SIFEA represents professional film editors
+                        and assistant editors working in the South
+                        Indian film industry.
+                    </p>
+
+                    <p>
+                        Membership is individual and numbered.
+                        A publicly available professional resume
+                        from November 2016 records SIFEA membership
+                        number 337.
+                    </p>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>Professional Identity</h4>
+
+                            <p>
+                                Represents film editing professionals
+                                and assistant editors.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Membership</h4>
+
+                            <p>
+                                Individual membership and
+                                professional association.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Industry Standards</h4>
+
+                            <p>
+                                Promotes compliance with association
+                                rules and professional practices.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="history-note">
+
+                        Membership number 337 does not establish
+                        the association's total active membership.
+
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     08. RULES AND DISCIPLINE
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>08. Rules &amp; Professional Discipline</h3>
+
+                    <p>
+                        According to SIFEA's public statements,
+                        member editors are required to employ
+                        association members as assistants.
+                    </p>
+
+                    <p>
+                        The association considers the employment
+                        of non-members as assistants a violation
+                        of its professional bylaws.
+                    </p>
+
+                    <div class="history-quote">
+
+                        SIFEA's professional rules are intended
+                        to protect employment opportunities for
+                        members and maintain the security and
+                        integrity of film production.
+
+                    </div>
+
+                    <p>
+                        The association's executive committee
+                        is responsible for examining alleged
+                        violations and taking disciplinary
+                        decisions according to its rules.
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     09. WELFARE
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>09. Welfare &amp; FEFSI Affiliation</h3>
+
+                    <p>
+                        SIFEA is affiliated with FEFSI,
+                        which provides a wider welfare framework
+                        for film-industry workers.
+                    </p>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>Medical Assistance</h4>
+
+                            <p>
+                                Medical aid for members facing
+                                health-related difficulties.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Financial Support</h4>
+
+                            <p>
+                                Financial assistance and
+                                emergency relief.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Legal Assistance</h4>
+
+                            <p>
+                                Support for contract disputes,
+                                non-payment and workplace grievances.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Family Welfare</h4>
+
+                            <p>
+                                Federation-level welfare initiatives
+                                for members and their families.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        The Tamil Nadu Cine Workers Welfare Board
+                        also provides various assistance schemes
+                        to eligible registered workers.
+                    </p>
+
+                    <p class="history-note">
+
+                        These are federation-level and state-level
+                        welfare provisions; they should not be
+                        interpreted as SIFEA-specific disbursement figures.
+
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     10. EDITING TECHNOLOGY
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>10. Evolution of Film Editing</h3>
+
+                    <p>
+                        SIFEA's official website identifies three
+                        important stages in the evolution of
+                        film-editing technology.
+                    </p>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>01. Moviola</h4>
+
+                            <p>
+                                A film-editing machine that enabled
+                                editors to view and cut film while
+                                assembling a motion picture.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>02. Steenbeck</h4>
+
+                            <p>
+                                A flatbed film-editing system that
+                                allowed editors to view, organise
+                                and splice film material.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>03. Non-Linear Editing</h4>
+
+                            <p>
+                                Digital editing technology that
+                                allows editors to access and arrange
+                                footage in any sequence using software.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="history-quote">
+
+                        From physical film editing to modern digital
+                        post-production, editing technology has
+                        continuously transformed the art and
+                        profession of filmmaking.
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     11. JANA NAYAGAN EPISODE
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>11. Jana Nayagan Episode – 2026</h3>
+
+                    <p>
+                        In April 2026, SIFEA attracted significant
+                        public attention following the reported
+                        leak of footage from the Tamil film
+                        <strong>Jana Nayagan</strong>.
+                    </p>
+
+                    <p>
+                        The association initially defended editor
+                        Pradeep E. Raghav in public statements.
+                        Subsequently, its executive committee
+                        announced his temporary suspension,
+                        citing alleged violations of association
+                        bylaws and negligence.
+                    </p>
+
+                    <div class="history-timeline">
+
+                        <div class="timeline-item">
+
+                            <h4>February 2026</h4>
+
+                            <p>
+                                Alleged unauthorised copying of
+                                film footage was reported.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>March 2026</h4>
+
+                            <p>
+                                The final version of the film
+                                was reported ready.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>April 2026</h4>
+
+                            <p>
+                                Footage from the film was
+                                reported to have leaked online.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>17 April 2026</h4>
+
+                            <p>
+                                SIFEA's executive committee
+                                reportedly held an emergency meeting.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>24 April 2026</h4>
+
+                            <p>
+                                The association announced the
+                                temporary suspension of
+                                Pradeep E. Raghav.
+                            </p>
+
+                        </div>
+
+
+                        <div class="timeline-item">
+
+                            <h4>25 April 2026</h4>
+
+                            <p>
+                                SIFEA President V. Gopikrishna
+                                discussed the issue and the
+                                association's professional protocols
+                                in an interview with Cinema Express.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="history-quote">
+
+                        The association explained that its
+                        professional protocols are established
+                        to preserve the sanctity of a film
+                        and maintain trust within the industry.
+
+                    </div>
+
+                    <p class="history-note">
+
+                        This section summarises reported allegations,
+                        association statements and disciplinary action.
+                        It does not independently determine
+                        responsibility for the leak.
+
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     12. HISTORICAL RECORDS
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>12. Historical Records &amp; Documentation</h3>
+
+                    <p>
+                        Although SIFEA has an established presence
+                        in the South Indian film industry,
+                        its complete institutional history
+                        is not yet available in a continuous
+                        public archive.
+                    </p>
+
+                    <p>
+                        The following records would help establish
+                        a more complete history of the association:
+                    </p>
+
+                    <div class="history-info-grid">
+
+                        <div class="history-info-box">
+
+                            <h4>Founding Records</h4>
+
+                            <p>
+                                Original registration documents and founding charter.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Leadership Records</h4>
+
+                            <p>
+                                Past presidents, secretaries and election records.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Membership Records</h4>
+
+                            <p>
+                                Historical membership registers and official totals.
+                            </p>
+
+                        </div>
+
+
+                        <div class="history-info-box">
+
+                            <h4>Achievements</h4>
+
+                            <p>
+                                Documented association activities and accomplishments.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     13. CONCLUSION
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>13. Conclusion</h3>
+
+                    <p>
+                        The Southern Indian Film Editors Association
+                        represents an important professional
+                        institution within South Indian cinema.
+                        Through its affiliation with FEFSI,
+                        membership structure, professional rules
+                        and collective representation, SIFEA
+                        contributes to the organisation and
+                        development of film-editing professionals.
+                    </p>
+
+                    <p>
+                        From traditional film-editing equipment
+                        to modern non-linear digital systems,
+                        the association remains connected to
+                        the changing technology and professional
+                        responsibilities of the editing industry.
+                    </p>
+
+                    <p>
+                        Its history, leadership, members and
+                        contributions form an important part
+                        of the wider heritage of South Indian
+                        film craftsmanship.
+                    </p>
+
+                </article>
+
+
+
+                <!-- =====================================
+                     14. REFERENCES
+                ===================================== -->
+
+                <article class="history-card">
+
+                    <h3>14. References &amp; Sources</h3>
+
+                    <p>
+                        The historical information presented
+                        in this section is based on the following
+                        public records and publications.
+                    </p>
+
+                    <ol class="history-source-list">
+
+                        <li>
+                            <a href="https://m.fefsi.in/Affiliate.html" target="_blank" rel="noopener noreferrer">
+
+                                FEFSI – Affiliate Associations
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://m.fefsi.in/" target="_blank" rel="noopener noreferrer">
+
+                                FEFSI – Official Website
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://silverscreenindia.com/movies/features/fefsi-how-it-started-why-it-matters/"
+                                target="_blank" rel="noopener noreferrer">
+
+                                Silverscreen India – FEFSI History
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://thesica.in/sica-50-glorious-years/" target="_blank"
+                                rel="noopener noreferrer">
+
+                                SICA – 50 Glorious Years
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://www.sifea.co.in" target="_blank" rel="noopener noreferrer">
+
+                                SIFEA – Official Website
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://www.dtnext.in/news/chennai/jana-nayagan-leak-film-editor-suspended-over-rule-violations"
+                                target="_blank" rel="noopener noreferrer">
+
+                                DT Next – Jana Nayagan Report
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://www.theweek.in/news/entertainment/2026/04/24/why-was-jana-nayagan-editor-pradeep-e-ragav-suspended-from-sifea-editors-body-clarifies.html"
+                                target="_blank" rel="noopener noreferrer">
+
+                                The Week – SIFEA Clarification
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://www.cinemaexpress.com/tamil/interviews/2026/Apr/25/exclusive-sifea-president-gopikrishna-on-jana-nayagan-editor-suspension-union-protocols-are-established-to-preserve-the-sanctity-of-a-film"
+                                target="_blank" rel="noopener noreferrer">
+
+                                Cinema Express – SIFEA President Interview
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://dipr.tn.gov.in/ords/r/dipr/info-prdept103/cine-workers-welfare-board"
+                                target="_blank" rel="noopener noreferrer">
+
+                                Tamil Nadu Cine Workers Welfare Board
+
+                            </a>
+                        </li>
+
+
+                        <li>
+                            <a href="https://indianexpress.com/article/entertainment/tamil/editors-association-defends-pradeep-e-raghav-in-jana-nayagan-leak-row-10634603/"
+                                target="_blank" rel="noopener noreferrer">
+
+                                The Indian Express – Editors Association Report
+
+                            </a>
+                        </li>
+
+                    </ol>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ===================================== -->
+
+    <footer class="main-footer">
+
+        <p>
+            &copy; 2026 <span>SIFEA</span>.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+
+    <!-- =====================================
+         BOOTSTRAP JAVASCRIPT
+    ===================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <!-- =====================================
+         NAVBAR JAVASCRIPT
+    ===================================== -->
+
+    <script>
 
         document.addEventListener("DOMContentLoaded", function () {
 
