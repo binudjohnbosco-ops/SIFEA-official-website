@@ -1287,6 +1287,15 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
         }
     </style>
 
+
+<style>
+/* Ensure the developer credit is visible on every page */
+.main-footer .developer-credit-wrap{display:flex!important;visibility:visible!important;opacity:1!important;width:100%!important;max-width:100%!important;min-height:1px!important;position:relative!important;z-index:5!important;justify-content:center!important;align-items:center!important;}
+.main-footer .developer-credit-card{display:flex!important;visibility:visible!important;opacity:1!important;max-width:760px!important;width:100%!important;margin:0 auto!important;}
+.main-footer .developer-credit-info{display:block!important;visibility:visible!important;opacity:1!important;}
+@media(max-width:575px){.main-footer .developer-credit-card{flex-direction:column!important;text-align:center!important;}}
+</style>
+
 </head>
 
 <body>
@@ -1710,7 +1719,28 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
 
                     <div class="footer-brand">SIFEA</div>
 
-                    <p>
+                    <div class="developer-credit-wrap">
+        <div class="developer-credit-card">
+            <img src="john%202.jpeg" alt="John Bosco - Website Developer" class="developer-credit-photo">
+            <div class="developer-credit-info">
+                <span class="developer-credit-label">WEBSITE DEVELOPER</span>
+                <h3>John Bosco</h3>
+                <p class="developer-credit-role">Front-End Web Developer</p>
+                <p class="developer-credit-description">Creating responsive, modern and user-friendly websites with clean design and interactive experiences.</p>
+                <div class="developer-credit-skills">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+                </div>
+                <a class="developer-credit-instagram" href="https://www.instagram.com/d_john_bosco/" target="_blank" rel="noopener noreferrer" aria-label="Visit John Bosco on Instagram">
+                    <i class="bi bi-instagram"></i> Follow on Instagram
+                </a>
+                <a class="developer-credit-facebook" href="https://www.facebook.com/profile.php?id=61556628820634" target="_blank" rel="noopener noreferrer" aria-label="Visit John Bosco on Facebook">
+                    <i class="bi bi-facebook"></i> Follow on Facebook
+                </a>
+            </div>
+        </div>
+    </div>
+
+        <p>
                         Southern Indian Film Editors Association
                         celebrates the art, heritage and professional
                         contribution of film editors in the South
@@ -1760,26 +1790,7 @@ nav.navbar .navbar-nav > .nav-item > .contact-btn {
         </div>
 
     
-    <div class="developer-credit-wrap">
-        <div class="developer-credit-card">
-            <img src="john%202.jpeg" alt="John Bosco - Website Developer" class="developer-credit-photo">
-            <div class="developer-credit-info">
-                <span class="developer-credit-label">WEBSITE DEVELOPER</span>
-                <h3>John Bosco</h3>
-                <p class="developer-credit-role">Front-End Web Developer</p>
-                <p class="developer-credit-description">Creating responsive, modern and user-friendly websites with clean design and interactive experiences.</p>
-                <div class="developer-credit-skills">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
-                </div>
-                <a class="developer-credit-instagram" href="https://www.instagram.com/d_john_bosco/" target="_blank" rel="noopener noreferrer" aria-label="Visit John Bosco on Instagram">
-                    <i class="bi bi-instagram"></i> Follow on Instagram
-                </a>
-                <a class="developer-credit-facebook" href="https://www.facebook.com/profile.php?id=61556628820634" target="_blank" rel="noopener noreferrer" aria-label="Visit John Bosco on Facebook">
-                    <i class="bi bi-facebook"></i> Follow on Facebook
-                </a>
-            </div>
-        </div>
-    </div>
+    
 
 </footer>
 
