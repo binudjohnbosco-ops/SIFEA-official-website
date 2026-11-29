@@ -463,6 +463,22 @@
             transform: translateY(-7px) scale(1.015);
         }
 
+        /* Strong, clearly visible hover pop-up on desktop/laptop */
+        @media (hover: hover) and (pointer: fine) {
+            .card-container .advanced-card {
+                transform: translate3d(0, 0, 0) scale(1);
+                transform-origin: center center;
+            }
+
+            .card-container .advanced-card:hover,
+            .card-container .advanced-card:focus-within {
+                transform: translate3d(0, -26px, 0) scale(1.09) !important;
+                box-shadow: 0 30px 60px rgba(0, 0, 0, 0.38), 0 0 30px rgba(214, 173, 101, 0.45);
+                border: 2px solid var(--gold);
+                z-index: 20;
+            }
+        }
+
         @keyframes cardFade {
             from {
                 opacity: 0;
