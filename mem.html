@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIFEA | National Film Award-Winning Editors</title>
+
+    <meta name="description"
+        content="Explore National Film Award for Best Editing winners from 1976 to 2024, their award-winning films and languages.">
+
+    <meta name="theme-color" content="#091321">
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* =====================================
+           ROOT VARIABLES
+        ===================================== */
+
+        :root {
+            --navy: #101b2d;
+            --dark-navy: #091321;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --white: #ffffff;
+            --muted: #aaa;
+            --border-gold: rgba(214, 173, 101, 0.3);
+        }
+
+        /* =====================================
+           GENERAL
+        ===================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark-navy);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Cinzel', serif;
+        }
+
+        /* =====================================
+           NAVBAR - SAME AS AWARD WINNERS PAGE
+        ===================================== */
+
+        .main-navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 13px 0;
+            background: rgba(9, 19, 33, 0.97);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border-gold);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+            transition: all 0.4s ease;
+        }
+
+        .main-navbar.scrolled {
+            padding: 7px 0;
+            background: rgba(9, 19, 33, 0.99);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .navbar-brand img {
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+            border-radius: 50%;
+            filter: drop-shadow(0 0 5px rgba(214, 173, 101, 0.4));
+            transition: 0.4s ease;
+        }
+
+        .navbar-brand:hover img {
+            transform: rotate(10deg) scale(1.1);
+            filter: drop-shadow(0 0 12px var(--gold));
+        }
+
+        .brand-name {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 2px;
+            transition: 0.3s ease;
+        }
+
+        .navbar-brand:hover .brand-name {
+            color: var(--light-gold);
+        }
+
+        .navbar-nav {
+            gap: 12px;
+            align-items: center;
+        }
+
+        .navbar-nav .nav-link {
+            position: relative;
+            padding: 12px 15px !important;
+            color: rgba(255, 255, 255, 0.85) !important;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            transition: 0.3s ease;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: 4px;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transform: translateX(-50%);
+            transition: width 0.35s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 65%;
+        }
+
+        .nav-contact {
+            display: inline-block;
+            padding: 10px 22px !important;
+            color: var(--dark-navy) !important;
+            background: linear-gradient(135deg, var(--gold), var(--light-gold));
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(214, 173, 101, 0.2);
+            transition: 0.3s ease;
+        }
+
+        .nav-contact:hover {
+            color: var(--dark-navy) !important;
+            background: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 7px 22px rgba(214, 173, 101, 0.4);
+        }
+
+        .navbar-toggler {
+            padding: 8px 11px;
+            border: 1px solid rgba(214, 173, 101, 0.5);
+            box-shadow: none !important;
+        }
+
+        .navbar-toggler-icon {
+            filter: brightness(0) saturate(100%) invert(78%) sepia(27%) saturate(610%) hue-rotate(353deg);
+        }
+
+        /* =====================================
+           BACKGROUND
+        ===================================== */
+
+        .page-background {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background:
+                radial-gradient(circle at 10% 15%, rgba(214, 173, 101, .09), transparent 30%),
+                radial-gradient(circle at 90% 70%, rgba(214, 173, 101, .07), transparent 30%),
+                linear-gradient(135deg, var(--dark-navy), var(--navy));
+        }
+
+        .gold-glow {
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            background: rgba(214, 173, 101, .08);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glow-one {
+            top: 20%;
+            left: -150px;
+        }
+
+        .glow-two {
+            right: -150px;
+            bottom: 10%;
+        }
+
+        /* =====================================
+           COMMON
+        ===================================== */
+
+        .section-padding {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-heading h2 {
+            color: var(--gold);
+            font-size: clamp(25px, 4vw, 36px);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 750px;
+            margin: auto;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .gold-line {
+            width: 75px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 18px auto;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* =====================================
+           HERO
+        ===================================== */
+
+        .page-hero {
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            overflow: hidden;
+
+            background:
+                linear-gradient(rgba(9, 19, 33, .88), rgba(9, 19, 33, .95)),
+                url("images/editing-hero.jpg") center/cover no-repeat;
+
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        .hero-content {
+            max-width: 950px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-label {
+            display: inline-block;
+            border: 1px solid var(--border-gold);
+            color: var(--gold);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            margin-bottom: 22px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(30px, 5vw, 55px);
+            font-weight: 900;
+            line-height: 1.3;
+
+            background: linear-gradient(110deg,
+                    #9c702c,
+                    var(--light-gold),
+                    var(--gold),
+                    #fff4d6,
+                    #9c702c);
+
+            background-size: 250% auto;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            animation: goldShine 4s linear infinite, headingReveal 1.2s ease;
+        }
+
+        .hero-content p {
+            color: #c3c8d0;
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 760px;
+            margin: 20px auto 0;
+        }
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
+
+        .intro-card {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            padding: 30px;
+            height: 100%;
+            transition: .4s ease;
+        }
+
+        .intro-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(214, 173, 101, .12);
+        }
+
+        .intro-card i {
+            color: var(--gold);
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .intro-card h3 {
+            color: var(--light-gold);
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .intro-card p {
+            color: #d0d5dd;
+            font-size: 13px;
+            line-height: 1.9;
+            margin: 0;
+        }
+
+        /* =====================================
+           STATISTICS
+        ===================================== */
+
+        .stat-card {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 15px;
+            padding: 25px 15px;
+            text-align: center;
+            height: 100%;
+            transition: .35s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+        }
+
+        .stat-card h3 {
+            color: var(--gold);
+            font-size: 32px;
+            font-weight: 800;
+        }
+
+        .stat-card p {
+            color: var(--muted);
+            font-size: 12px;
+            margin: 8px 0 0;
+        }
+
+        /* =====================================
+           SEARCH AND FILTER
+        ===================================== */
+
+        .filter-panel {
+            background: linear-gradient(145deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .filter-panel label {
+            display: block;
+            color: var(--light-gold);
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 9px;
+        }
+
+        .filter-panel input,
+        .filter-panel select {
+            width: 100%;
+            min-height: 48px;
+            padding: 11px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border-gold);
+            background: #091321;
+            color: white;
+            outline: none;
+            font-family: 'Poppins', sans-serif;
+            font-size: 13px;
+        }
+
+        .filter-panel input:focus,
+        .filter-panel select:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(214, 173, 101, .12);
+        }
+
+        .filter-panel select option {
+            background: #091321;
+            color: white;
+        }
+
+        .results-count {
+            color: var(--gold);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* =====================================
+           AWARD TABLE
+        ===================================== */
+
+        .table-wrapper {
+            overflow-x: auto;
+            border: 1px solid var(--border-gold);
+            border-radius: 15px;
+            background: rgba(16, 27, 45, .85);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .18);
+        }
+
+        .award-table {
+            width: 100%;
+            min-width: 700px;
+            border-collapse: collapse;
+            margin: 0;
+        }
+
+        .award-table thead th {
+            background: linear-gradient(135deg, #d6ad65, #a77b3d);
+            color: #091321;
+            font-family: 'Cinzel', serif;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            padding: 19px 17px;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .award-table tbody td {
+            color: #e4e8ee;
+            padding: 17px;
+            border-bottom: 1px solid rgba(214, 173, 101, .13);
+            font-size: 13px;
+            vertical-align: middle;
+        }
+
+        .award-table tbody tr {
+            transition: background .3s ease;
+        }
+
+        .award-table tbody tr:hover {
+            background: rgba(214, 173, 101, .09);
+        }
+
+        .award-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .year-badge {
+            display: inline-block;
+            color: var(--light-gold);
+            background: rgba(214, 173, 101, .12);
+            border: 1px solid var(--border-gold);
+            border-radius: 7px;
+            padding: 6px 11px;
+            font-weight: 700;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .editor-name {
+            color: var(--light-gold);
+            font-weight: 600;
+        }
+
+        .film-name {
+            color: #e5c78e;
+            font-style: italic;
+        }
+
+        .language-badge {
+            display: inline-block;
+            border: 1px solid rgba(214, 173, 101, .25);
+            border-radius: 20px;
+            padding: 5px 11px;
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: .5px;
+        }
+
+        .no-results {
+            display: none;
+            text-align: center;
+            color: var(--muted);
+            padding: 35px 15px;
+            font-size: 14px;
+        }
+
+        /* =====================================
+           MARQUEE
+        ===================================== */
+
+        .marquee-section {
+            padding: 65px 0;
+            overflow: hidden;
+            background: rgba(255, 255, 255, .025);
+            border-top: 1px solid var(--border-gold);
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        .marquee-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .marquee-heading h2 {
+            color: var(--gold);
+            font-size: 27px;
+        }
+
+        .marquee-heading p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .marquee-wrapper {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 20px;
+            animation: marqueeScroll 35s linear infinite;
+        }
+
+        .marquee-wrapper:hover .marquee-track {
+            animation-play-state: paused;
+        }
+
+        .marquee-track img {
+            width: 250px;
+            height: 155px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid var(--border-gold);
+            opacity: .85;
+            transition: .3s;
+        }
+
+        .marquee-track img:hover {
+            opacity: 1;
+            border-color: var(--gold);
+            transform: scale(1.03);
+        }
+
+        @keyframes marqueeScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* =====================================
+           QUOTE
+        ===================================== */
+
+        .quote-box {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            padding: 40px 30px;
+            background: rgba(214, 173, 101, .07);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+        }
+
+        .quote-box i {
+            font-size: 35px;
+            color: var(--gold);
+        }
+
+        .quote-box p {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(17px, 2.5vw, 23px);
+            color: var(--light-gold);
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .main-footer {
+            background: #060e19;
+            border-top: 1px solid var(--border-gold);
+            padding: 55px 0 20px;
+        }
+
+        .footer-brand {
+            color: var(--gold);
+            font-family: 'Cinzel', serif;
+            font-size: 23px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .main-footer p,
+        .main-footer li {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .main-footer h5 {
+            color: var(--light-gold);
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        .main-footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .main-footer ul li {
+            margin-bottom: 9px;
+        }
+
+        .main-footer a {
+            color: var(--muted);
+            transition: .3s;
+        }
+
+        .main-footer a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .1);
+            margin-top: 35px;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+            font-size: 12px;
+        }
+
+        /* =====================================
+           REVEAL ANIMATION
+        ===================================== */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =====================================
+           ANIMATIONS
+        ===================================== */
+
+        @keyframes goldShine {
+            0% {
+                background-position: 200% center;
+            }
+
+            100% {
+                background-position: -200% center;
+            }
+        }
+
+        @keyframes headingReveal {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+                letter-spacing: 12px;
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =====================================
+           RESPONSIVE NAVBAR
+        ===================================== */
+
+        @media (max-width: 991px) {
+
+            .navbar-collapse {
+                padding: 15px;
+                margin-top: 15px;
+                background: var(--dark-navy);
+                border: 1px solid var(--border-gold);
+                border-radius: 12px;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+            }
+
+            .navbar-nav {
+                align-items: stretch;
+                gap: 5px;
+            }
+
+            .navbar-nav .nav-link {
+                padding: 12px 15px !important;
+            }
+
+            .navbar-nav .nav-link::after {
+                display: none;
+            }
+
+            .navbar-nav .nav-link:hover,
+            .navbar-nav .nav-link.active {
+                background: rgba(214, 173, 101, .1);
+                border-radius: 7px;
+            }
+
+            .nav-contact {
+                display: block;
+                margin-top: 10px;
+                text-align: center;
+            }
+        }
+
+        /* =====================================
+           TABLET
+        ===================================== */
+
+        @media (max-width: 768px) {
+
+            .section-padding {
+                padding: 60px 0;
+            }
+
+            .page-hero {
+                min-height: 350px;
+                padding: 65px 18px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+            }
+
+            .marquee-track img {
+                width: 220px;
+                height: 145px;
+            }
+        }
+
+        /* =====================================
+           MOBILE
+        ===================================== */
+
+        @media (max-width: 480px) {
+
+            .section-padding {
+                padding: 45px 0;
+            }
+
+            .page-hero {
+                min-height: 320px;
+                padding: 55px 15px;
+            }
+
+            .hero-label {
+                font-size: 9px;
+                letter-spacing: 1px;
+            }
+
+            .hero-content p {
+                font-size: 13px;
+            }
+
+            .brand-name {
+                font-size: 16px;
+                letter-spacing: 1px;
+            }
+
+            .navbar-brand {
+                gap: 8px;
+            }
+
+            .navbar-brand img {
+                width: 43px;
+                height: 43px;
+            }
+
+            .filter-panel {
+                padding: 18px;
+            }
+
+            .marquee-track img {
+                width: 195px;
+                height: 130px;
+            }
+
+            .quote-box {
+                padding: 30px 18px;
+            }
+        }
+
+        /* =====================================
+           REDUCED MOTION
+        ===================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="page-background"></div>
+    <div class="gold-glow glow-one"></div>
+    <div class="gold-glow glow-two"></div>
+
+    <!-- =====================================
+         NAVBAR
+    ===================================== -->
+
+    <nav class="navbar navbar-expand-lg main-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+
+                <img src="./sifea logo.jpg" alt="SIFEA Logo">
+
+                <span class="brand-name">SIFEA</span>
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aw.html">National Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="mem.html">Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-contact" href="contact.html">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- =====================================
+         HERO
+    ===================================== -->
+
+    <header class="page-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                NATIONAL FILM AWARDS • BEST EDITING
+            </span>
+
+            <h1>National Film Award-Winning Editors</h1>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Celebrating the editors whose creativity, precision
+                and storytelling have shaped Indian cinema.
+                Explore the National Film Award for Best Editing
+                winners and their award-winning films from 1976 to 2024.
+            </p>
+
+        </div>
+
+    </header>
+
+    <!-- =====================================
+         INTRODUCTION
+    ===================================== -->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">A LEGACY OF EXCELLENCE</span>
+
+                <h2>Masters Behind the Edit</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    Film editing is the art of shaping individual
+                    shots into a meaningful cinematic experience.
+                    The National Film Award for Best Editing honours
+                    the editors whose craft brings stories to life.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 reveal">
+
+                    <div class="intro-card">
+
+                        <i class="bi bi-film"></i>
+
+                        <h3>The Art of Editing</h3>
+
+                        <p>
+                            Editors shape the rhythm, continuity,
+                            emotion and narrative flow of a film.
+                            Through every cut and transition,
+                            they transform raw footage into
+                            compelling storytelling.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 reveal">
+
+                    <div class="intro-card">
+
+                        <i class="bi bi-trophy"></i>
+
+                        <h3>National Recognition</h3>
+
+                        <p>
+                            The National Film Award for Best Editing
+                            recognises exceptional creative and
+                            technical achievement in Indian cinema.
+                            The award-winning editors listed here
+                            represent a remarkable legacy of craft.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         STATISTICS
+    ===================================== -->
+
+    <section class="section-padding pt-0">
+
+        <div class="container">
+
+            <div class="row g-3">
+
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <h3>49</h3>
+                        <p>Listed Award Years</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <h3>1976</h3>
+                        <p>First Listed Year</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <h3>2024</h3>
+                        <p>Latest Listed Year</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3 reveal">
+                    <div class="stat-card">
+                        <h3>12+</h3>
+                        <p>Film Languages</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         AWARD WINNERS TABLE
+    ===================================== -->
+
+    <section class="section-padding national-section" id="award-winners">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">1976 – 2024</span>
+
+                <h2>National Film Award Winners</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    A chronological record of the National Film Award
+                    for Best Editing, presented in descending order
+                    from the latest listed award year to the earliest.
+                </p>
+
+            </div>
+
+            <!-- SEARCH AND FILTER -->
+
+            <div class="filter-panel reveal">
+
+                <div class="row g-3 align-items-end">
+
+                    <div class="col-lg-7">
+
+                        <label for="searchInput">
+                            <i class="bi bi-search"></i> Search by year, editor or film
+                        </label>
+
+                        <input type="search" id="searchInput" placeholder="Search award winners..." autocomplete="off">
+
+                    </div>
+
+                    <div class="col-lg-3">
+
+                        <label for="languageFilter">
+                            <i class="bi bi-translate"></i> Filter by language
+                        </label>
+
+                        <select id="languageFilter">
+
+                            <option value="all">All Languages</option>
+                            <option value="Assamese">Assamese</option>
+                            <option value="Bengali">Bengali</option>
+                            <option value="English">English</option>
+                            <option value="Hindi">Hindi</option>
+                            <option value="Kannada">Kannada</option>
+                            <option value="Malayalam">Malayalam</option>
+                            <option value="Marathi">Marathi</option>
+                            <option value="Tamil">Tamil</option>
+                            <option value="Telugu">Telugu</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-lg-2">
+
+                        <div class="results-count" id="resultsCount">
+                            49 records
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- AWARD TABLE -->
+
+            <div class="table-wrapper reveal">
+
+                <table class="award-table">
+
+                    <thead>
+
+                        <tr>
+                            <th>Year</th>
+                            <th>Editor</th>
+                            <th>Award-Winning Film</th>
+                            <th>Language</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="awardTableBody">
+
+                        <!-- GENERATED BY JAVASCRIPT -->
+
+                    </tbody>
+
+                </table>
+
+                <div class="no-results" id="noResults">
+                    <i class="bi bi-search fs-3 d-block mb-2"></i>
+                    No matching award winners found.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         IMAGE MARQUEE
+    ===================================== -->
+
+    <section class="marquee-section">
+
+        <div class="container">
+
+            <div class="marquee-heading reveal">
+
+                <span class="eyebrow">A VISUAL COLLECTION</span>
+
+                <h2>Celebrating Indian Cinema</h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+                    A visual tribute to the artists, editors
+                    and creative achievements of Indian cinema.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="marquee-wrapper">
+
+            <div class="marquee-track">
+
+                <!-- FIRST SET -->
+
+                <img src="./member img/e ragav.jpg" alt="Film editing" loading="lazy">
+                <img src="./member img/lenin 2.avif" alt="Film editor" loading="lazy">
+                <img src="./member img/richard cevin.jpg" alt="Film industry" loading="lazy">
+                <img src="./member img/gopi president.jpg" alt="Film association" loading="lazy">
+                <img src="./member img/renu" alt="Film editing legacy" loading="lazy">
+                <img src="./member img/sreekar" alt="Indian cinema" loading="lazy">
+                <img src="./member img/vijay" alt="Film editing" loading="lazy">
+
+                <!-- DUPLICATE SET FOR CONTINUOUS SCROLL -->
+
+                <img src="./member img/e ragav.jpg" alt="" aria-hidden="true" loading="lazy">
+                <img src="./member img/lenin 2.avif" alt="" aria-hidden="true" loading="lazy">
+                <img src="./member img/richard cevin.jpg" alt="" aria-hidden="true" loading="lazy">
+                <img src="./member img/gopi president.jpg" alt="" aria-hidden="true" loading="lazy">
+                <img src="./member img/renu" alt="" aria-hidden="true" loading="lazy">
+                <img src="./member img/sreekar" alt="" aria-hidden="true" loading="lazy">
+                <img src="./member img/vijay" alt="" aria-hidden="true" loading="lazy">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         QUOTE
+    ===================================== -->
+
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="quote-box reveal">
+
+                <i class="bi bi-quote"></i>
+
+                <p>
+                    "The editor creates the rhythm, emotion
+                    and meaning that bring a film to life."
+                </p>
+
+                <div class="gold-line"></div>
+
+                <span class="eyebrow">THE ART OF FILM EDITING</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+         FOOTER
+    ===================================== -->
+
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+
+                    <div class="footer-brand">SIFEA</div>
+
+                    <p>
+                        Southern Indian Film Editors Association
+                        celebrates the art, heritage and professional
+                        contribution of film editors in the South
+                        Indian film industry.
+                    </p>
+
+                </div>
+
+                <div class="col-6 col-lg-3">
+
+                    <h5>Quick Links</h5>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About SIFEA</a></li>
+                        <li><a href="aw.html">Award Winners</a></li>
+                        <li><a href="mem.html">Members</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-6 col-lg-4">
+
+                    <h5>Explore SIFEA</h5>
+
+                    <ul>
+                        <li><a href="#award-winners">National Award Winners</a></li>
+                        <li><a href="#award-winners">Award-Winning Editors</a></li>
+                        <li><a href="contact.html">Contact Association</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 <span style="color:var(--gold)">SIFEA</span> –
+                    Southern Indian Film Editors Association.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- =====================================
+         BOOTSTRAP JAVASCRIPT
+    ===================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =====================================
+         AWARD DATA + TABLE FILTERING
+    ===================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            /* =====================================
+               NATIONAL FILM AWARD DATA
+               DESCENDING ORDER: 2024 TO 1976
+            ===================================== */
+
+            const awardWinners = [
+
+                { year: "2024", editor: "R. Kalaivannan", film: "Amaran", language: "Tamil" },
+                { year: "2023", editor: "Midhun Murali", film: "Pookkaalam", language: "Malayalam" },
+                { year: "2022", editor: "Mahesh Bhuvanend", film: "Aattam", language: "Malayalam" },
+                { year: "2021 (69th)", editor: "Abhro Banerjee", film: "If Memory Serves Me Right", language: "English" },
+                { year: "2020 (68th)", editor: "A. Sreekar Prasad", film: "Sivaranjiniyum Innum Sila Pengalum", language: "Tamil" },
+                { year: "2019", editor: "Naveen Nooli", film: "Jersey", language: "Telugu" },
+                { year: "2018", editor: "Nagendra K. Ujjani", film: "Nathicharami", language: "Kannada" },
+                { year: "2017", editor: "Rima Das", film: "Village Rockstars", language: "Assamese" },
+                { year: "2016", editor: "Rameshwar S. Bhagat", film: "Ventilator", language: "Marathi" },
+                { year: "2015", editor: "Kishore Te", film: "Visaranai", language: "Tamil" },
+                { year: "2014", editor: "Vivek Harshan", film: "Jigarthanda", language: "Tamil" },
+                { year: "2013", editor: "V. J. Sabu Joseph", film: "Vallinam", language: "Tamil" },
+                { year: "2012", editor: "Namrata Rao", film: "Kahaani", language: "Hindi" },
+                { year: "2011", editor: "Praveen K. L. and N. B. Srikanth", film: "Aaranya Kaandam", language: "Tamil" },
+                { year: "2010", editor: "Kishore Te", film: "Aadukalam", language: "Tamil" },
+                { year: "2009", editor: "Arghyakamal Mitra", film: "Abohomaan", language: "Bengali" },
+                { year: "2008", editor: "A. Sreekar Prasad", film: "Firaaq", language: "Hindi" },
+                { year: "2007", editor: "B. Ajith Kumar", film: "Naalu Pennungal", language: "Malayalam" },
+                { year: "2006", editor: "A. Raja Mohammad", film: "Paruthiveeran", language: "Tamil" },
+                { year: "2005", editor: "P. S. Bharati", film: "Rang De Basanti", language: "Hindi" },
+                { year: "2004", editor: "Suresh Pai", film: "Page 3", language: "Hindi" },
+                { year: "2003", editor: "Aarif Sheikh", film: "Samay: When Time Strikes", language: "Hindi" },
+                { year: "2002", editor: "A. Sreekar Prasad", film: "Kannathil Muthamittal", language: "Tamil" },
+                { year: "2001", editor: "Beena Paul", film: "Mitr, My Friend", language: "English" },
+                { year: "2000", editor: "Suresh Pai and Apurva Asrani", film: "Snip!", language: "English" },
+                { year: "1999", editor: "A. Sreekar Prasad", film: "Vanaprastham", language: "Malayalam" },
+                { year: "1998", editor: "Renu Saluja", film: "Godmother", language: "Hindi" },
+                { year: "1997", editor: "A. Sreekar Prasad", film: "The Terrorist", language: "Tamil" },
+                { year: "1996", editor: "A. Sreekar Prasad", film: "Rag Birag", language: "Assamese" },
+                { year: "1995", editor: "Suresh Urs", film: "Bombay", language: "Tamil" },
+                { year: "1994", editor: "B. Lenin and V. T. Vijayan", film: "Kaadhalan", language: "Tamil" },
+                { year: "1993", editor: "Renu Saluja", film: "Sardar", language: "Hindi" },
+                { year: "1992", editor: "M. S. Mani", film: "Sargam", language: "Malayalam" },
+                { year: "1991", editor: "Renu Saluja", film: "Dharavi", language: "Hindi" },
+                { year: "1990", editor: "M. S. Mani", film: "Iyer the Great", language: "Malayalam" },
+                { year: "1989", editor: "Renu Saluja", film: "Parinda", language: "Hindi" },
+                { year: "1988", editor: "A. Sreekar Prasad", film: "Raakh", language: "Hindi" },
+                { year: "1987", editor: "P. Mohanraj", film: "Vedham Pudhithu", language: "Tamil" },
+                { year: "1986", editor: "Sanjiv Shah", film: "Mirch Masala", language: "Hindi" },
+                { year: "1985", editor: "Babu Sheikh", film: "Hum Naujawan", language: "Hindi" },
+                { year: "1984", editor: "Anil Malnad", film: "Sitaara", language: "Telugu" },
+                { year: "1983", editor: "Mrinmoy Chakraborty", film: "Khandhar", language: "Hindi" },
+                { year: "1982", editor: "Keshav Hirani", film: "Arth", language: "Hindi" },
+                { year: "1981", editor: "Bhanudas Divakar", film: "Arohan", language: "Hindi" },
+                { year: "1980", editor: "Gangadhar Naskar", film: "Akaler Shandhaney", language: "Bengali" },
+                { year: "1979", editor: "Gangadhar Naskar", film: "Ek Din Pratidin", language: "Bengali" },
+                { year: "1978", editor: "Gangadhar Naskar", film: "Parasuram", language: "Bengali" },
+                { year: "1977", editor: "Waman Bhonsle and Gurudutt Shirali", film: "Inkaar", language: "Hindi" },
+                { year: "1976", editor: "K. Babu Rao", film: "Siri Siri Muvva", language: "Telugu" }
+
+            ];
+
+            /* =====================================
+               RENDER TABLE
+            ===================================== */
+
+            const tableBody = document.getElementById("awardTableBody");
+            const searchInput = document.getElementById("searchInput");
+            const languageFilter = document.getElementById("languageFilter");
+            const resultsCount = document.getElementById("resultsCount");
+            const noResults = document.getElementById("noResults");
+
+            function renderTable(data) {
+
+                tableBody.innerHTML = "";
+
+                data.forEach(function (winner) {
+
+                    const row = document.createElement("tr");
+
+                    const yearCell = document.createElement("td");
+                    const yearBadge = document.createElement("span");
+                    yearBadge.className = "year-badge";
+                    yearBadge.textContent = winner.year;
+                    yearCell.appendChild(yearBadge);
+
+                    const editorCell = document.createElement("td");
+                    editorCell.className = "editor-name";
+                    editorCell.textContent = winner.editor;
+
+                    const filmCell = document.createElement("td");
+                    filmCell.className = "film-name";
+                    filmCell.textContent = winner.film;
+
+                    const languageCell = document.createElement("td");
+                    const languageBadge = document.createElement("span");
+                    languageBadge.className = "language-badge";
+                    languageBadge.textContent = winner.language;
+                    languageCell.appendChild(languageBadge);
+
+                    row.appendChild(yearCell);
+                    row.appendChild(editorCell);
+                    row.appendChild(filmCell);
+                    row.appendChild(languageCell);
+
+                    tableBody.appendChild(row);
+
+                });
+
+                resultsCount.textContent =
+                    data.length + (data.length === 1 ? " record" : " records");
+
+                noResults.style.display =
+                    data.length === 0 ? "block" : "none";
+
+            }
+
+            /* =====================================
+               SEARCH + LANGUAGE FILTER
+            ===================================== */
+
+            function filterAwards() {
+
+                const searchValue = searchInput.value
+                    .trim()
+                    .toLowerCase();
+
+                const selectedLanguage = languageFilter.value;
+
+                const filteredData = awardWinners.filter(function (winner) {
+
+                    const searchableText = (
+                        winner.year + " " +
+                        winner.editor + " " +
+                        winner.film + " " +
+                        winner.language
+                    ).toLowerCase();
+
+                    const matchesSearch =
+                        searchableText.includes(searchValue);
+
+                    const matchesLanguage =
+                        selectedLanguage === "all" ||
+                        winner.language === selectedLanguage;
+
+                    return matchesSearch && matchesLanguage;
+
+                });
+
+                renderTable(filteredData);
+
+            }
+
+            searchInput.addEventListener("input", filterAwards);
+            languageFilter.addEventListener("change", filterAwards);
+
+            // INITIAL TABLE
+
+            renderTable(awardWinners);
+
+            /* =====================================
+               NAVBAR SCROLL EFFECT
+            ===================================== */
+
+            const navbar = document.querySelector(".main-navbar");
+
+            function updateNavbar() {
+
+                if (!navbar) return;
+
+                navbar.classList.toggle("scrolled", window.scrollY > 50);
+
+            }
+
+            window.addEventListener("scroll", updateNavbar, {
+                passive: true
+            });
+
+            updateNavbar();
+
+            /* =====================================
+               ACTIVE NAVIGATION
+            ===================================== */
+
+            const currentPage = window.location.pathname
+                .split("/")
+                .pop() || "index.html";
+
+            document.querySelectorAll("#navbarNav .nav-link").forEach(link => {
+
+                const linkPage = link.getAttribute("href");
+
+                if (linkPage === currentPage) {
+
+                    link.classList.add("active");
+                    link.setAttribute("aria-current", "page");
+
+                } else {
+
+                    link.classList.remove("active");
+                    link.removeAttribute("aria-current");
+
+                }
+
+            });
+
+            /* =====================================
+               CLOSE MOBILE NAVBAR
+            ===================================== */
+
+            const navbarCollapse = document.getElementById("navbarNav");
+
+            document.querySelectorAll("#navbarNav .nav-link, #navbarNav .nav-contact")
+                .forEach(link => {
+
+                    link.addEventListener("click", function () {
+
+                        if (window.innerWidth < 992 && navbarCollapse) {
+
+                            const collapse =
+                                bootstrap.Collapse.getInstance(navbarCollapse);
+
+                            if (collapse) {
+                                collapse.hide();
+                            }
+
+                        }
+
+                    });
+
+                });
+
+            /* =====================================
+               SCROLL REVEAL
+            ===================================== */
+
+            const revealElements = document.querySelectorAll(".reveal");
+
+            if ("IntersectionObserver" in window) {
+
+                const observer = new IntersectionObserver(
+                    function (entries, observerInstance) {
+
+                        entries.forEach(function (entry) {
+
+                            if (entry.isIntersecting) {
+
+                                entry.target.classList.add("show");
+
+                                observerInstance.unobserve(entry.target);
+
+                            }
+
+                        });
+
+                    },
+                    {
+                        threshold: 0.12
+                    }
+                );
+
+                revealElements.forEach(function (element) {
+                    observer.observe(element);
+                });
+
+            } else {
+
+                revealElements.forEach(function (element) {
+                    element.classList.add("show");
+                });
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
