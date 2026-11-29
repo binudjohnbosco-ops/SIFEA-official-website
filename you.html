@@ -1,0 +1,1171 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIFEA Interviews | Southern Indian Film Editors Association</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #101b2d;
+            --dark-navy: #091321;
+            --gold: #d6ad65;
+            --light-gold: #f4dfb0;
+            --white: #fff;
+            --border-gold: rgba(214, 173, 101, .3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark-navy);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: rgba(9, 19, 33, .94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-gold);
+            padding: 13px 0;
+            transition: .3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 8px 0;
+            background: rgba(9, 19, 33, .98);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, .3);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--light-gold) !important;
+            font-family: 'Cinzel', serif;
+            font-size: 23px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .navbar-brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            color: #eee !important;
+            font-size: 13px;
+            font-weight: 500;
+            margin: 0 7px;
+            position: relative;
+            transition: .3s ease;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 2px;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: .3s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--gold) !important;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 100%;
+        }
+
+        .contact-btn {
+            background: var(--gold);
+            color: var(--dark-navy) !important;
+            border-radius: 30px;
+            padding: 9px 20px !important;
+            font-weight: 700 !important;
+        }
+
+        .contact-btn:hover {
+            background: var(--light-gold);
+        }
+
+        .contact-btn::after {
+            display: none;
+        }
+
+        .navbar-toggler {
+            border-color: var(--gold);
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 0 .15rem rgba(214, 173, 101, .3);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* MAIN SECTION */
+
+        .interviews-section {
+            min-height: 100vh;
+            padding: 150px 0 90px;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 15% 15%, rgba(214, 173, 101, .09), transparent 30%),
+                radial-gradient(circle at 85% 75%, rgba(214, 173, 101, .07), transparent 30%),
+                linear-gradient(135deg, var(--dark-navy), var(--navy), #101820);
+        }
+
+        .interviews-section::before,
+        .interviews-section::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: rgba(214, 173, 101, .04);
+            filter: blur(70px);
+            pointer-events: none;
+        }
+
+        .interviews-section::before {
+            top: 10%;
+            left: -150px;
+        }
+
+        .interviews-section::after {
+            bottom: 5%;
+            right: -150px;
+        }
+
+        /* HEADING */
+
+        .section-heading {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-heading h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(30px, 5vw, 48px);
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg,
+                    #b78c47,
+                    #fff0c8,
+                    #d6ad65,
+                    #fff0c8,
+                    #b78c47);
+            background-size: 200% auto;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: goldShine 5s linear infinite;
+        }
+
+        @keyframes goldShine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        .heading-line {
+            width: 90px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0 auto 18px;
+            border-radius: 5px;
+        }
+
+        .section-heading p {
+            color: #c5cbd3;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* VIDEO GRID */
+
+        .videos-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        /* VIDEO CARD */
+
+        .video-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 17px;
+            min-height: 175px;
+            background: linear-gradient(135deg, #17283b, #101820);
+            border: 1px solid var(--border-gold);
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .2);
+            position: relative;
+            overflow: hidden;
+            transition: .4s ease;
+            opacity: 0;
+            transform: translateY(35px);
+        }
+
+        .video-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .video-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 70%;
+            height: 100%;
+            background: linear-gradient(100deg,
+                    transparent,
+                    rgba(255, 255, 255, .07),
+                    transparent);
+            transform: skewX(-20deg);
+            transition: .7s ease;
+            pointer-events: none;
+        }
+
+        .video-card:hover::before {
+            left: 150%;
+        }
+
+        .video-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .35);
+        }
+
+        /* THUMBNAIL */
+
+        .video-thumbnail {
+            width: 220px;
+            height: 125px;
+            flex-shrink: 0;
+            position: relative;
+            display: block;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid var(--gold);
+            background: #050b13;
+        }
+
+        .video-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: .5s ease;
+        }
+
+        .video-card:hover .video-thumbnail img {
+            transform: scale(1.09);
+        }
+
+        .thumbnail-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: .3s ease;
+        }
+
+        .video-thumbnail:hover .thumbnail-overlay {
+            background: rgba(0, 0, 0, .45);
+        }
+
+        .play-button {
+            width: 53px;
+            height: 53px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 20px rgba(214, 173, 101, .5);
+            transition: .3s ease;
+        }
+
+        .play-button::after {
+            content: "";
+            margin-left: 5px;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-left: 15px solid var(--dark-navy);
+        }
+
+        .video-thumbnail:hover .play-button {
+            transform: scale(1.15);
+            background: var(--light-gold);
+        }
+
+        /* VIDEO INFORMATION */
+
+        .video-info {
+            position: relative;
+            z-index: 1;
+            min-width: 0;
+        }
+
+        .video-info h3 {
+            color: var(--light-gold);
+            font-family: 'Cinzel', serif;
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .video-category {
+            display: inline-block;
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 1.3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .video-info p {
+            color: #c5cbd3;
+            font-size: 12px;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .watch-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 8px 16px;
+            border: 1px solid var(--gold);
+            border-radius: 30px;
+            color: var(--light-gold);
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 600;
+            transition: .3s ease;
+        }
+
+        .watch-link:hover {
+            background: var(--gold);
+            color: var(--dark-navy);
+            box-shadow: 0 0 15px rgba(214, 173, 101, .3);
+        }
+
+        /* VIDEO COUNT */
+
+        .video-count {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-top: 40px;
+            color: #b9c0c9;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .video-count span {
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #060d17;
+            border-top: 1px solid var(--border-gold);
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        footer p {
+            color: #aaa;
+            font-size: 12px;
+            margin: 0;
+        }
+
+        footer span {
+            color: var(--gold);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1199px) {
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .video-thumbnail {
+                width: 240px;
+                height: 135px;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .navbar-collapse {
+                padding-top: 15px;
+            }
+
+            .navbar-nav .nav-link {
+                display: inline-block;
+                margin: 7px 0;
+            }
+
+            .interviews-section {
+                padding-top: 130px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar-brand {
+                font-size: 17px;
+                letter-spacing: 1px;
+            }
+
+            .navbar-brand img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .interviews-section {
+                padding: 120px 0 60px;
+            }
+
+            .section-heading {
+                margin-bottom: 35px;
+            }
+
+            .video-card {
+                gap: 12px;
+                padding: 12px;
+                min-height: 115px;
+            }
+
+            .video-thumbnail {
+                width: 125px;
+                height: 95px;
+            }
+
+            .play-button {
+                width: 38px;
+                height: 38px;
+            }
+
+            .play-button::after {
+                border-top-width: 7px;
+                border-bottom-width: 7px;
+                border-left-width: 11px;
+            }
+
+            .video-info h3 {
+                font-size: 13px;
+                margin-bottom: 6px;
+            }
+
+            .video-category {
+                font-size: 8px;
+                margin-bottom: 5px;
+            }
+
+            .video-info p {
+                font-size: 10px;
+                line-height: 1.5;
+                margin-bottom: 7px;
+            }
+
+            .watch-link {
+                padding: 6px 10px;
+                font-size: 9px;
+            }
+        }
+
+        @media (max-width: 350px) {
+            .video-card {
+                gap: 9px;
+                padding: 9px;
+            }
+
+            .video-thumbnail {
+                width: 105px;
+                height: 85px;
+            }
+
+            .video-info h3 {
+                font-size: 11px;
+            }
+        }
+
+        /* REDUCED MOTION */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+
+            .video-card {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="./sifea logo.jpg" alt="SIFEA Logo">
+                <span>SIFEA</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aw.html">National Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mem.html">Award Winners</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="members.html">Members</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="interviews.html">Interviews</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link contact-btn" href="cont.html">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- INTERVIEWS SECTION -->
+
+    <section class="interviews-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <h1>SIFEA INTERVIEWS</h1>
+
+                <div class="heading-line"></div>
+
+                <p>Conversations, Experiences & Stories of Film Editors</p>
+
+            </div>
+
+
+            <div class="videos-grid">
+
+
+                <!-- VIDEO 01 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=iSqgiL8j5Ag" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 01">
+
+                        <img src="https://img.youtube.com/vi/iSqgiL8j5Ag/hqdefault.jpg" alt="Interview 01 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 01</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Watch the interview and explore the experiences of film editing professionals.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=iSqgiL8j5Ag" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 02 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=MWq2E6rU8WY&t=1099s"
+                        target="_blank" rel="noopener noreferrer" aria-label="Watch Interview 02">
+
+                        <img src="https://img.youtube.com/vi/MWq2E6rU8WY/hqdefault.jpg" alt="Interview 02 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 02</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Discover professional insights and experiences from the editing industry.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=MWq2E6rU8WY&t=1099s" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 03 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=mgqgE8eAZwg" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 03">
+
+                        <img src="https://img.youtube.com/vi/mgqgE8eAZwg/hqdefault.jpg" alt="Interview 03 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 03</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Explore another conversation about creativity and the art of film editing.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=mgqgE8eAZwg" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 04 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=b8jpUF3ifiw" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 04">
+
+                        <img src="https://img.youtube.com/vi/b8jpUF3ifiw/hqdefault.jpg" alt="Interview 04 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 04</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Watch the discussion and learn more about the world of film editing.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=b8jpUF3ifiw" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 05 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=ZYfHya9Q_Wg" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 05">
+
+                        <img src="https://img.youtube.com/vi/ZYfHya9Q_Wg/hqdefault.jpg" alt="Interview 05 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 05</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Insights and stories from the people behind film editing.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=ZYfHya9Q_Wg" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 06 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=69e6RwL5c5Q" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 06">
+
+                        <img src="https://img.youtube.com/vi/69e6RwL5c5Q/hqdefault.jpg" alt="Interview 06 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 06</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Listen to the experiences and perspectives of editing professionals.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=69e6RwL5c5Q" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 07 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=vzgB3NpAfKw" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 07">
+
+                        <img src="https://img.youtube.com/vi/vzgB3NpAfKw/hqdefault.jpg" alt="Interview 07 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 07</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Discover the creative journey and knowledge of film editing professionals.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=vzgB3NpAfKw" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 08 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=h6UbjxkNOm0" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 08">
+
+                        <img src="https://img.youtube.com/vi/h6UbjxkNOm0/hqdefault.jpg" alt="Interview 08 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 08</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>A conversation celebrating the skills and stories of film editors.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=h6UbjxkNOm0" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 09 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=exfQ8R2WaUk" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 09">
+
+                        <img src="https://img.youtube.com/vi/exfQ8R2WaUk/hqdefault.jpg" alt="Interview 09 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 09</h3>
+
+                        <span class="video-category">Film Editor Interview</span>
+
+                        <p>Watch another interview featuring experiences from the editing field.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=exfQ8R2WaUk" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 10 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=PG7lWOE3hUw&t=2s" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 10">
+
+                        <img src="https://img.youtube.com/vi/PG7lWOE3hUw/hqdefault.jpg" alt="Interview 10 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 10</h3>
+
+                        <span class="video-category">Don Bosco Interview</span>
+
+                        <p>A special interview discussing the journey and experiences of film editing.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=PG7lWOE3hUw&t=2s" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 11 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=tS88dVhHNTc" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 11">
+
+                        <img src="https://img.youtube.com/vi/tS88dVhHNTc/hqdefault.jpg" alt="Interview 11 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 11</h3>
+
+                        <span class="video-category">Don Bosco Interview</span>
+
+                        <p>Explore the experiences and professional journey of film editing.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=tS88dVhHNTc" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 12 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=WvIJ4pFU7bQ" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 12">
+
+                        <img src="https://img.youtube.com/vi/WvIJ4pFU7bQ/hqdefault.jpg" alt="Interview 12 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 12</h3>
+
+                        <span class="video-category">Don Bosco Interview</span>
+
+                        <p>Discover the stories, knowledge and experiences behind film editing.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=WvIJ4pFU7bQ" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VIDEO 13 -->
+
+                <div class="video-card">
+
+                    <a class="video-thumbnail" href="https://www.youtube.com/watch?v=JHyrKnm3UfQ" target="_blank"
+                        rel="noopener noreferrer" aria-label="Watch Interview 13">
+
+                        <img src="https://img.youtube.com/vi/JHyrKnm3UfQ/hqdefault.jpg" alt="Interview 13 thumbnail"
+                            loading="lazy">
+
+                        <div class="thumbnail-overlay">
+                            <div class="play-button"></div>
+                        </div>
+
+                    </a>
+
+                    <div class="video-info">
+
+                        <h3>Interview 13</h3>
+
+                        <span class="video-category">Don Bosco Interview</span>
+
+                        <p>Watch the final interview in this collection of film editing conversations.</p>
+
+                        <a class="watch-link" href="https://www.youtube.com/watch?v=JHyrKnm3UfQ" target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ Watch Video
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="video-count">
+                SHOWCASING <span>13 INTERVIEWS</span> OF FILM EDITING
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 <span>SIFEA</span> – Southern Indian Film Editors Association.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        // NAVBAR SCROLL EFFECT
+
+        window.addEventListener("scroll", function () {
+
+            const navbar = document.querySelector(".navbar");
+
+            if (window.scrollY > 40) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
+            }
+
+        });
+
+
+        // REVEAL VIDEO CARDS ON SCROLL
+
+        const cards = document.querySelectorAll(".video-card");
+
+        const observer = new IntersectionObserver(function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("show");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.12
+        });
+
+        cards.forEach(function (card) {
+            observer.observe(card);
+        });
+
+
+        // CLOSE MOBILE MENU AFTER SELECTING A LINK
+
+        document.querySelectorAll(".navbar-nav .nav-link").forEach(function (link) {
+
+            link.addEventListener("click", function () {
+
+                const menu = document.querySelector("#mainNavbar");
+
+                if (menu.classList.contains("show")) {
+                    bootstrap.Collapse.getOrCreateInstance(menu).hide();
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
+```
